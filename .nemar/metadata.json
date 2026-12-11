@@ -1,0 +1,94 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Elena Bondi": {
+      "orcid": "0000-0001-7940-0864"
+    },
+    "Yidan Ding": {
+      "orcid": "0009-0003-9363-7755",
+      "affiliations": [
+        {
+          "name": "Carnegie Mellon University",
+          "identifier": "https://ror.org/05x2bcf33",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Bin He": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.1184/R1/29264621.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.neuroimage.2025.121311",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001411",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001411",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Simultaneous EEG-fMRI Motor Execution and Imagery Study: MR-Artifact-Corrected BrainVision Scalp EEG Subset",
+  "license": "CC-BY-NC-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "2.83 GB (148 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "This dataset contains MR-artifact-corrected scalp EEG recordings acquired simultaneously with 3T fMRI from 17 healthy participants performing motor execution and motor imagery of the right hand, left hand, and right foot, alternating with resting-state blocks. It comprises 51 BrainVision recordings (3 runs per participant, 64 channels, 250 Hz) in which gradient and ballistocardiogram artifacts were removed and the data were filtered. It is a BIDS derivative subset of the Carnegie Mellon KiltHub release and supports EEG-informed fMRI analyses of neurovascular coupling.",
+  "methods_description": "EEG was recorded with a BrainAmp MR plus amplifier and BrainCap MR cap inside a Siemens Magnetom Prisma 3T scanner. Participants performed 22-second motor blocks (a 2-second instruction cue followed by four 3-second trials) and 16-second rest blocks. Preprocessing in BrainVision Analyzer 2.3 removed gradient and ballistocardiogram artifacts, applied a 0.1-70 Hz bandpass and a 60 Hz notch filter, and downsampled the data to 250 Hz.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "simultaneous EEG-fMRI"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "motor execution"
+    },
+    {
+      "term": "neurovascular coupling"
+    },
+    {
+      "term": "ballistocardiogram artifact"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Magnetic Resonance Imaging",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008279"
+    }
+  ],
+  "source_hash": "dcf6b74ec5c626f7544664de8e738f7cae9d4f2bda4b02b9bc35e0d7bec5baec"
+}
