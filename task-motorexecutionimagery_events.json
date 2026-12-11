@@ -1,0 +1,40 @@
+{
+  "onset": {
+    "Description": "Event onset relative to run start",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Experimental condition, instruction, scanner trigger, BCG cardiac marker, or quality interval defined in upstream README.txt",
+    "Levels": {
+      "right_hand_motor_execution": "Start of right-hand clenching motor execution trial (upstream Stimulus marker S 1)",
+      "right_hand_motor_imagery": "Start of right-hand clenching motor imagery trial (upstream Stimulus marker S 2)",
+      "left_hand_motor_execution": "Start of left-hand clenching motor execution trial (upstream Stimulus marker S 3)",
+      "left_hand_motor_imagery": "Start of left-hand clenching motor imagery trial (upstream Stimulus marker S 4)",
+      "right_foot_motor_execution": "Start of right-foot/toes clenching motor execution trial (upstream Stimulus marker S 5)",
+      "right_foot_motor_imagery": "Start of right-foot/toes clenching motor imagery trial (upstream Stimulus marker S 6)",
+      "stimulus_program_start": "Start of stimulus presentation program (upstream Stimulus marker S 16)",
+      "instruction_motor_execution": "2-second text instruction cue preceding a motor execution block (upstream Stimulus marker S 32)",
+      "instruction_motor_imagery": "2-second text instruction cue preceding a motor imagery block (upstream Stimulus marker S 48)",
+      "fmri_volume_trigger": "Trigger signal from Siemens Magnetom Prisma fMRI scanner marking the start of each fMRI volume (upstream Response marker R128)",
+      "run_start": "Start of run marker (upstream Response marker start)",
+      "bcg_r_peak": "Cardiac R-peak identified for ballistocardiogram artifact correction (upstream Pulse Artifact marker R)",
+      "bcg_template_start": "Start point of template pulse used for BCG artifact correction (upstream TPULSE marker TSTART)",
+      "bcg_template_r_peak": "R-peak of template pulse used for BCG artifact correction (upstream TPULSE marker TPEAK)",
+      "bcg_template_end": "End point of template pulse used for BCG artifact correction (upstream TPULSE marker TEND)",
+      "bad_interval": "Noisy EEG interval identified by the upstream researchers (upstream Bad Interval marker)"
+    }
+  },
+  "value": {
+    "Description": "Verbatim BrainVision marker description string from upstream .vmrk"
+  },
+  "marker_type": {
+    "Description": "BrainVision marker class (Stimulus, Response, Pulse Artifact, TPULSE, Bad Interval)"
+  },
+  "sample": {
+    "Description": "Zero-based sample index at 250 Hz"
+  }
+}

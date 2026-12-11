@@ -1,0 +1,34 @@
+{
+  "Name": "Simultaneous EEG-fMRI Motor Execution and Imagery Study: MR-Artifact-Corrected BrainVision Scalp EEG Subset",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-NC-4.0",
+  "Authors": [
+    "Elena Bondi",
+    "Yidan Ding",
+    "Bin He"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "BrainVision Analyzer",
+      "Version": "2.3",
+      "Description": "Upstream MR-induced gradient artifact (GA) and ballistocardiogram (BCG) artifact correction recorded concurrently inside a Siemens Magnetom Prisma 3T scanner, followed by 0.1-70 Hz bandpass filtering, 60 Hz notch filtering, and downsampling to 250 Hz (Bondi, Ding, & He, 2025)."
+    }
+  ],
+  "HowToAcknowledge": "Please cite Bondi, E., Ding, Y., Zhang, Y., Maggioni, E., & He, B. (2025, https://doi.org/10.1016/j.neuroimage.2025.121311) and the Carnegie Mellon University KiltHub dataset release (https://doi.org/10.1184/R1/29264621.v1).",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.neuroimage.2025.121311",
+    "https://kilthub.cmu.edu/articles/dataset/EEG-fMRI_Dataset_for_A_Whole-Brain_EEG-Informed_fMRI_Analysis_Across_Multiple_Motor_Conditions/29264621/1"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.1184/R1/29264621.v1",
+      "URL": "https://kilthub.cmu.edu/articles/dataset/EEG-fMRI_Dataset_for_A_Whole-Brain_EEG-Informed_fMRI_Analysis_Across_Multiple_Motor_Conditions/29264621/1",
+      "Version": "1"
+    }
+  ],
+  "EthicsApprovals": [
+    "Thirty-seven healthy, able-bodied participants were recruited for this study, each providing written informed consent under a protocol approved by the Institutional Review Board of Carnegie Mellon University (protocol number: STUDY2017_00000548)."
+  ],
+  "Version": "1.0.0"
+}

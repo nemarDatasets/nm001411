@@ -1,0 +1,2 @@
+1.0.0 2026-12-11
+  - Curated BIDS 1.9.0 BrainVision EEG derivative release from Carnegie Mellon University KiltHub 10.1184/R1/29264621.v1 (preprocessed_eeg.zip, 17 subjects x 3 runs = 51 recordings): scrubbed BrainVision headers and New Segment timestamps, mapped all stimulus/scanner/BCG .vmrk markers into BIDS events.tsv + events.json, and added regular-Git NeuralReport QC.

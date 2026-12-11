@@ -1,0 +1,2179 @@
+onset	duration	trial_type	value	marker_type	sample
+0	0	run_start	start	Response	0
+0	0	fmri_volume_trigger	R128	Response	0
+0.028	0	stimulus_program_start	S 16	Stimulus	7
+0.752	0	bcg_r_peak	R	Pulse Artifact	188
+1.492	0	bcg_r_peak	R	Pulse Artifact	373
+2	0	fmri_volume_trigger	R128	Response	500
+2.24	0	bcg_r_peak	R	Pulse Artifact	560
+3.028	0	bcg_r_peak	R	Pulse Artifact	757
+3.844	0	bcg_r_peak	R	Pulse Artifact	961
+4	0	fmri_volume_trigger	R128	Response	1000
+4.704	0	bcg_r_peak	R	Pulse Artifact	1176
+5.38	0	instruction_motor_execution	S 32	Stimulus	1345
+5.576	0	bcg_r_peak	R	Pulse Artifact	1394
+6	0	fmri_volume_trigger	R128	Response	1500
+6.432	0	bcg_r_peak	R	Pulse Artifact	1608
+7.284	0	bcg_r_peak	R	Pulse Artifact	1821
+8	0	fmri_volume_trigger	R128	Response	2000
+8.156	0	bcg_r_peak	R	Pulse Artifact	2039
+9.012	0	bcg_r_peak	R	Pulse Artifact	2253
+9.024	0	right_foot_motor_execution	S 5	Stimulus	2256
+9.528	0	right_foot_motor_execution	S 5	Stimulus	2382
+9.852	0	bcg_r_peak	R	Pulse Artifact	2463
+10	0	fmri_volume_trigger	R128	Response	2500
+10.008	0	right_foot_motor_execution	S 5	Stimulus	2502
+10.508	0	right_foot_motor_execution	S 5	Stimulus	2627
+10.684	0	bcg_r_peak	R	Pulse Artifact	2671
+11.008	0	right_foot_motor_execution	S 5	Stimulus	2752
+11.512	0	bcg_r_peak	R	Pulse Artifact	2878
+11.524	0	right_foot_motor_execution	S 5	Stimulus	2881
+12	0	fmri_volume_trigger	R128	Response	3000
+12.344	0	bcg_r_peak	R	Pulse Artifact	3086
+13.152	0	bcg_r_peak	R	Pulse Artifact	3288
+13.956	0	bcg_r_peak	R	Pulse Artifact	3489
+14	0	fmri_volume_trigger	R128	Response	3500
+14.028	0	right_foot_motor_execution	S 5	Stimulus	3507
+14.528	0	right_foot_motor_execution	S 5	Stimulus	3632
+14.816	0	bcg_r_peak	R	Pulse Artifact	3704
+15.024	0	right_foot_motor_execution	S 5	Stimulus	3756
+15.528	0	right_foot_motor_execution	S 5	Stimulus	3882
+15.688	0	bcg_r_peak	R	Pulse Artifact	3922
+16	0	fmri_volume_trigger	R128	Response	4000
+16.024	0	right_foot_motor_execution	S 5	Stimulus	4006
+16.508	0	right_foot_motor_execution	S 5	Stimulus	4127
+16.568	0	bcg_r_peak	R	Pulse Artifact	4142
+17.424	0	bcg_r_peak	R	Pulse Artifact	4356
+18	0	fmri_volume_trigger	R128	Response	4500
+18.148	0	bcg_template_start	TSTART	TPULSE	4537
+18.28	0	bcg_template_r_peak	TPEAK	TPULSE	4570
+18.28	0	bcg_r_peak	R	Pulse Artifact	4570
+18.648	0	bcg_template_end	TEND	TPULSE	4662
+19.028	0	right_foot_motor_execution	S 5	Stimulus	4757
+19.156	0	bcg_r_peak	R	Pulse Artifact	4789
+19.528	0	right_foot_motor_execution	S 5	Stimulus	4882
+20	0	fmri_volume_trigger	R128	Response	5000
+20.028	0	right_foot_motor_execution	S 5	Stimulus	5007
+20.036	0	bcg_r_peak	R	Pulse Artifact	5009
+20.528	0	right_foot_motor_execution	S 5	Stimulus	5132
+20.88	0	bcg_r_peak	R	Pulse Artifact	5220
+21.024	0	right_foot_motor_execution	S 5	Stimulus	5256
+21.508	0	right_foot_motor_execution	S 5	Stimulus	5377
+21.72	0	bcg_r_peak	R	Pulse Artifact	5430
+22	0	fmri_volume_trigger	R128	Response	5500
+22.552	0	bcg_r_peak	R	Pulse Artifact	5638
+23.404	0	bcg_r_peak	R	Pulse Artifact	5851
+24	0	fmri_volume_trigger	R128	Response	6000
+24.024	0	right_foot_motor_execution	S 5	Stimulus	6006
+24.28	0	bcg_r_peak	R	Pulse Artifact	6070
+24.524	0	right_foot_motor_execution	S 5	Stimulus	6131
+25.024	0	right_foot_motor_execution	S 5	Stimulus	6256
+25.132	0	bcg_r_peak	R	Pulse Artifact	6283
+25.524	0	right_foot_motor_execution	S 5	Stimulus	6381
+25.956	0	bcg_r_peak	R	Pulse Artifact	6489
+26	0	fmri_volume_trigger	R128	Response	6500
+26.028	0	right_foot_motor_execution	S 5	Stimulus	6507
+26.528	0	right_foot_motor_execution	S 5	Stimulus	6632
+26.804	0	bcg_r_peak	R	Pulse Artifact	6701
+27.652	0	bcg_r_peak	R	Pulse Artifact	6913
+28	0	fmri_volume_trigger	R128	Response	7000
+28.508	0	bcg_r_peak	R	Pulse Artifact	7127
+29.352	0	bcg_r_peak	R	Pulse Artifact	7338
+30	0	fmri_volume_trigger	R128	Response	7500
+30.204	0	bcg_r_peak	R	Pulse Artifact	7551
+31.108	0	bcg_r_peak	R	Pulse Artifact	7777
+32	0	fmri_volume_trigger	R128	Response	8000
+32.012	0	bcg_r_peak	R	Pulse Artifact	8003
+32.884	0	bcg_r_peak	R	Pulse Artifact	8221
+33.732	0	bcg_r_peak	R	Pulse Artifact	8433
+34	0	fmri_volume_trigger	R128	Response	8500
+34.608	0	bcg_r_peak	R	Pulse Artifact	8652
+35.512	0	bcg_r_peak	R	Pulse Artifact	8878
+36	0	fmri_volume_trigger	R128	Response	9000
+36.404	0	bcg_r_peak	R	Pulse Artifact	9101
+37.268	0	bcg_r_peak	R	Pulse Artifact	9317
+38	0	fmri_volume_trigger	R128	Response	9500
+38.136	0	bcg_r_peak	R	Pulse Artifact	9534
+39.016	0	bcg_r_peak	R	Pulse Artifact	9754
+39.916	0	bcg_r_peak	R	Pulse Artifact	9979
+40	0	fmri_volume_trigger	R128	Response	10000
+40.784	0	bcg_r_peak	R	Pulse Artifact	10196
+41.632	0	bcg_r_peak	R	Pulse Artifact	10408
+42	0	fmri_volume_trigger	R128	Response	10500
+42.492	0	bcg_r_peak	R	Pulse Artifact	10623
+43.348	0	instruction_motor_imagery	S 48	Stimulus	10837
+43.384	0	bcg_r_peak	R	Pulse Artifact	10846
+44	0	fmri_volume_trigger	R128	Response	11000
+44.252	0	bcg_r_peak	R	Pulse Artifact	11063
+45.048	0	bcg_r_peak	R	Pulse Artifact	11262
+45.82	0	bcg_r_peak	R	Pulse Artifact	11455
+46	0	fmri_volume_trigger	R128	Response	11500
+46.616	0	bcg_r_peak	R	Pulse Artifact	11654
+47.024	0	right_foot_motor_imagery	S 6	Stimulus	11756
+47.484	0	bcg_r_peak	R	Pulse Artifact	11871
+47.528	0	right_foot_motor_imagery	S 6	Stimulus	11882
+48	0	fmri_volume_trigger	R128	Response	12000
+48.028	0	right_foot_motor_imagery	S 6	Stimulus	12007
+48.368	0	bcg_r_peak	R	Pulse Artifact	12092
+48.524	0	right_foot_motor_imagery	S 6	Stimulus	12131
+49.028	0	right_foot_motor_imagery	S 6	Stimulus	12257
+49.24	0	bcg_r_peak	R	Pulse Artifact	12310
+49.524	0	right_foot_motor_imagery	S 6	Stimulus	12381
+50	0	fmri_volume_trigger	R128	Response	12500
+50.128	0	bcg_r_peak	R	Pulse Artifact	12532
+51.028	0	bcg_r_peak	R	Pulse Artifact	12757
+51.944	0	bcg_r_peak	R	Pulse Artifact	12986
+52	0	fmri_volume_trigger	R128	Response	13000
+52.024	0	right_foot_motor_imagery	S 6	Stimulus	13006
+52.524	0	right_foot_motor_imagery	S 6	Stimulus	13131
+52.816	0	bcg_r_peak	R	Pulse Artifact	13204
+53.008	0	right_foot_motor_imagery	S 6	Stimulus	13252
+53.528	0	right_foot_motor_imagery	S 6	Stimulus	13382
+53.672	0	bcg_r_peak	R	Pulse Artifact	13418
+54	0	fmri_volume_trigger	R128	Response	13500
+54.028	0	right_foot_motor_imagery	S 6	Stimulus	13507
+54.528	0	right_foot_motor_imagery	S 6	Stimulus	13632
+54.532	0	bcg_r_peak	R	Pulse Artifact	13633
+55.38	0	bcg_r_peak	R	Pulse Artifact	13845
+56	0	fmri_volume_trigger	R128	Response	14000
+56.212	0	bcg_r_peak	R	Pulse Artifact	14053
+57.024	0	right_foot_motor_imagery	S 6	Stimulus	14256
+57.064	0	bcg_r_peak	R	Pulse Artifact	14266
+57.524	0	right_foot_motor_imagery	S 6	Stimulus	14381
+57.94	0	bcg_r_peak	R	Pulse Artifact	14485
+58	0	fmri_volume_trigger	R128	Response	14500
+58.024	0	right_foot_motor_imagery	S 6	Stimulus	14506
+58.528	0	right_foot_motor_imagery	S 6	Stimulus	14632
+58.824	0	bcg_r_peak	R	Pulse Artifact	14706
+59.028	0	right_foot_motor_imagery	S 6	Stimulus	14757
+59.528	0	right_foot_motor_imagery	S 6	Stimulus	14882
+59.684	0	bcg_r_peak	R	Pulse Artifact	14921
+60	0	fmri_volume_trigger	R128	Response	15000
+60.568	0	bcg_r_peak	R	Pulse Artifact	15142
+61.444	0	bcg_r_peak	R	Pulse Artifact	15361
+62	0	fmri_volume_trigger	R128	Response	15500
+62.024	0	right_foot_motor_imagery	S 6	Stimulus	15506
+62.312	0	bcg_r_peak	R	Pulse Artifact	15578
+62.524	0	right_foot_motor_imagery	S 6	Stimulus	15631
+63.024	0	right_foot_motor_imagery	S 6	Stimulus	15756
+63.168	0	bcg_r_peak	R	Pulse Artifact	15792
+63.524	0	right_foot_motor_imagery	S 6	Stimulus	15881
+64	0	fmri_volume_trigger	R128	Response	16000
+64.024	0	right_foot_motor_imagery	S 6	Stimulus	16006
+64.024	0	bcg_r_peak	R	Pulse Artifact	16006
+64.524	0	right_foot_motor_imagery	S 6	Stimulus	16131
+64.876	0	bcg_r_peak	R	Pulse Artifact	16219
+65.74	0	bcg_r_peak	R	Pulse Artifact	16435
+66	0	fmri_volume_trigger	R128	Response	16500
+66.604	0	bcg_r_peak	R	Pulse Artifact	16651
+67.444	0	bcg_r_peak	R	Pulse Artifact	16861
+68	0	fmri_volume_trigger	R128	Response	17000
+68.328	0	bcg_r_peak	R	Pulse Artifact	17082
+69.224	0	bcg_r_peak	R	Pulse Artifact	17306
+70	0	fmri_volume_trigger	R128	Response	17500
+70.092	0	bcg_r_peak	R	Pulse Artifact	17523
+70.936	0	bcg_r_peak	R	Pulse Artifact	17734
+71.796	0	bcg_r_peak	R	Pulse Artifact	17949
+72	0	fmri_volume_trigger	R128	Response	18000
+72.684	0	bcg_r_peak	R	Pulse Artifact	18171
+73.564	0	bcg_r_peak	R	Pulse Artifact	18391
+74	0	fmri_volume_trigger	R128	Response	18500
+74.42	0	bcg_r_peak	R	Pulse Artifact	18605
+75.276	0	bcg_r_peak	R	Pulse Artifact	18819
+76	0	fmri_volume_trigger	R128	Response	19000
+76.156	0	bcg_r_peak	R	Pulse Artifact	19039
+77.04	0	bcg_r_peak	R	Pulse Artifact	19260
+77.908	0	bcg_r_peak	R	Pulse Artifact	19477
+78	0	fmri_volume_trigger	R128	Response	19500
+78.744	0	bcg_r_peak	R	Pulse Artifact	19686
+79.596	0	bcg_r_peak	R	Pulse Artifact	19899
+80	0	fmri_volume_trigger	R128	Response	20000
+80.476	0	bcg_r_peak	R	Pulse Artifact	20119
+81.116	0	instruction_motor_execution	S 32	Stimulus	20279
+81.336	0	bcg_r_peak	R	Pulse Artifact	20334
+82	0	fmri_volume_trigger	R128	Response	20500
+82.184	0	bcg_r_peak	R	Pulse Artifact	20546
+83.036	0	bcg_r_peak	R	Pulse Artifact	20759
+83.92	0	bcg_r_peak	R	Pulse Artifact	20980
+84	0	fmri_volume_trigger	R128	Response	21000
+84.796	0	bcg_r_peak	R	Pulse Artifact	21199
+85.024	0	left_hand_motor_execution	S 3	Stimulus	21256
+85.524	0	left_hand_motor_execution	S 3	Stimulus	21381
+85.656	0	bcg_r_peak	R	Pulse Artifact	21414
+86	0	fmri_volume_trigger	R128	Response	21500
+86.024	0	left_hand_motor_execution	S 3	Stimulus	21506
+86.52	0	bcg_r_peak	R	Pulse Artifact	21630
+86.524	0	left_hand_motor_execution	S 3	Stimulus	21631
+87.024	0	left_hand_motor_execution	S 3	Stimulus	21756
+87.364	0	bcg_r_peak	R	Pulse Artifact	21841
+87.524	0	left_hand_motor_execution	S 3	Stimulus	21881
+88	0	fmri_volume_trigger	R128	Response	22000
+88.224	0	bcg_r_peak	R	Pulse Artifact	22056
+89.048	0	bcg_r_peak	R	Pulse Artifact	22262
+89.876	0	bcg_r_peak	R	Pulse Artifact	22469
+90	0	fmri_volume_trigger	R128	Response	22500
+90.024	0	left_hand_motor_execution	S 3	Stimulus	22506
+90.524	0	left_hand_motor_execution	S 3	Stimulus	22631
+90.68	0	bcg_r_peak	R	Pulse Artifact	22670
+91.024	0	left_hand_motor_execution	S 3	Stimulus	22756
+91.444	0	bcg_r_peak	R	Pulse Artifact	22861
+91.524	0	left_hand_motor_execution	S 3	Stimulus	22881
+92	0	fmri_volume_trigger	R128	Response	23000
+92.024	0	left_hand_motor_execution	S 3	Stimulus	23006
+92.208	0	bcg_r_peak	R	Pulse Artifact	23052
+92.524	0	left_hand_motor_execution	S 3	Stimulus	23131
+92.964	0	bcg_r_peak	R	Pulse Artifact	23241
+93.764	0	bcg_r_peak	R	Pulse Artifact	23441
+94	0	fmri_volume_trigger	R128	Response	23500
+94.596	0	bcg_r_peak	R	Pulse Artifact	23649
+95.024	0	left_hand_motor_execution	S 3	Stimulus	23756
+95.444	0	bcg_r_peak	R	Pulse Artifact	23861
+95.524	0	left_hand_motor_execution	S 3	Stimulus	23881
+96	0	fmri_volume_trigger	R128	Response	24000
+96.024	0	left_hand_motor_execution	S 3	Stimulus	24006
+96.288	0	bcg_r_peak	R	Pulse Artifact	24072
+96.524	0	left_hand_motor_execution	S 3	Stimulus	24131
+97.024	0	left_hand_motor_execution	S 3	Stimulus	24256
+97.112	0	bcg_r_peak	R	Pulse Artifact	24278
+97.524	0	left_hand_motor_execution	S 3	Stimulus	24381
+97.94	0	bcg_r_peak	R	Pulse Artifact	24485
+98	0	fmri_volume_trigger	R128	Response	24500
+98.768	0	bcg_r_peak	R	Pulse Artifact	24692
+99.572	0	bcg_r_peak	R	Pulse Artifact	24893
+100	0	fmri_volume_trigger	R128	Response	25000
+100.024	0	left_hand_motor_execution	S 3	Stimulus	25006
+100.372	0	bcg_r_peak	R	Pulse Artifact	25093
+100.524	0	left_hand_motor_execution	S 3	Stimulus	25131
+101.024	0	left_hand_motor_execution	S 3	Stimulus	25256
+101.208	0	bcg_r_peak	R	Pulse Artifact	25302
+101.524	0	left_hand_motor_execution	S 3	Stimulus	25381
+102	0	fmri_volume_trigger	R128	Response	25500
+102.024	0	left_hand_motor_execution	S 3	Stimulus	25506
+102.032	0	bcg_r_peak	R	Pulse Artifact	25508
+102.524	0	left_hand_motor_execution	S 3	Stimulus	25631
+102.848	0	bcg_r_peak	R	Pulse Artifact	25712
+103.644	0	bcg_r_peak	R	Pulse Artifact	25911
+104	0	fmri_volume_trigger	R128	Response	26000
+104.44	0	bcg_r_peak	R	Pulse Artifact	26110
+105.252	0	bcg_r_peak	R	Pulse Artifact	26313
+106	0	fmri_volume_trigger	R128	Response	26500
+106.076	0	bcg_r_peak	R	Pulse Artifact	26519
+106.896	0	bcg_r_peak	R	Pulse Artifact	26724
+107.7	0	bcg_r_peak	R	Pulse Artifact	26925
+108	0	fmri_volume_trigger	R128	Response	27000
+108.516	0	bcg_r_peak	R	Pulse Artifact	27129
+109.348	0	bcg_r_peak	R	Pulse Artifact	27337
+110	0	fmri_volume_trigger	R128	Response	27500
+110.184	0	bcg_r_peak	R	Pulse Artifact	27546
+111.008	0	bcg_r_peak	R	Pulse Artifact	27752
+111.808	0	bcg_r_peak	R	Pulse Artifact	27952
+112	0	fmri_volume_trigger	R128	Response	28000
+112.624	0	bcg_r_peak	R	Pulse Artifact	28156
+113.452	0	bcg_r_peak	R	Pulse Artifact	28363
+114	0	fmri_volume_trigger	R128	Response	28500
+114.292	0	bcg_r_peak	R	Pulse Artifact	28573
+115.124	0	bcg_r_peak	R	Pulse Artifact	28781
+115.948	0	bcg_r_peak	R	Pulse Artifact	28987
+116	0	fmri_volume_trigger	R128	Response	29000
+116.792	0	bcg_r_peak	R	Pulse Artifact	29198
+117.652	0	bcg_r_peak	R	Pulse Artifact	29413
+118	0	fmri_volume_trigger	R128	Response	29500
+118.508	0	bcg_r_peak	R	Pulse Artifact	29627
+119.112	0	instruction_motor_imagery	S 48	Stimulus	29778
+119.352	0	bcg_r_peak	R	Pulse Artifact	29838
+120	0	fmri_volume_trigger	R128	Response	30000
+120.2	0	bcg_r_peak	R	Pulse Artifact	30050
+121.048	0	bcg_r_peak	R	Pulse Artifact	30262
+121.888	0	bcg_r_peak	R	Pulse Artifact	30472
+122	0	fmri_volume_trigger	R128	Response	30500
+122.716	0	bcg_r_peak	R	Pulse Artifact	30679
+123.024	0	left_hand_motor_imagery	S 4	Stimulus	30756
+123.52	0	bcg_r_peak	R	Pulse Artifact	30880
+123.524	0	left_hand_motor_imagery	S 4	Stimulus	30881
+124	0	fmri_volume_trigger	R128	Response	31000
+124.024	0	left_hand_motor_imagery	S 4	Stimulus	31006
+124.344	0	bcg_r_peak	R	Pulse Artifact	31086
+124.524	0	left_hand_motor_imagery	S 4	Stimulus	31131
+125.024	0	left_hand_motor_imagery	S 4	Stimulus	31256
+125.188	0	bcg_r_peak	R	Pulse Artifact	31297
+125.524	0	left_hand_motor_imagery	S 4	Stimulus	31381
+126	0	fmri_volume_trigger	R128	Response	31500
+126.048	0	bcg_r_peak	R	Pulse Artifact	31512
+126.904	0	bcg_r_peak	R	Pulse Artifact	31726
+127.768	0	bcg_r_peak	R	Pulse Artifact	31942
+128	0	fmri_volume_trigger	R128	Response	32000
+128.024	0	left_hand_motor_imagery	S 4	Stimulus	32006
+128.524	0	left_hand_motor_imagery	S 4	Stimulus	32131
+128.624	0	bcg_r_peak	R	Pulse Artifact	32156
+129.024	0	left_hand_motor_imagery	S 4	Stimulus	32256
+129.476	0	bcg_r_peak	R	Pulse Artifact	32369
+129.524	0	left_hand_motor_imagery	S 4	Stimulus	32381
+130	0	fmri_volume_trigger	R128	Response	32500
+130.024	0	left_hand_motor_imagery	S 4	Stimulus	32506
+130.332	0	bcg_r_peak	R	Pulse Artifact	32583
+130.524	0	left_hand_motor_imagery	S 4	Stimulus	32631
+131.188	0	bcg_r_peak	R	Pulse Artifact	32797
+132	0	fmri_volume_trigger	R128	Response	33000
+132.036	0	bcg_r_peak	R	Pulse Artifact	33009
+132.888	0	bcg_r_peak	R	Pulse Artifact	33222
+133.024	0	left_hand_motor_imagery	S 4	Stimulus	33256
+133.524	0	left_hand_motor_imagery	S 4	Stimulus	33381
+133.72	0	bcg_r_peak	R	Pulse Artifact	33430
+134	0	fmri_volume_trigger	R128	Response	33500
+134.024	0	left_hand_motor_imagery	S 4	Stimulus	33506
+134.524	0	left_hand_motor_imagery	S 4	Stimulus	33631
+134.552	0	bcg_r_peak	R	Pulse Artifact	33638
+135.024	0	left_hand_motor_imagery	S 4	Stimulus	33756
+135.408	0	bcg_r_peak	R	Pulse Artifact	33852
+135.524	0	left_hand_motor_imagery	S 4	Stimulus	33881
+136	0	fmri_volume_trigger	R128	Response	34000
+136.268	0	bcg_r_peak	R	Pulse Artifact	34067
+137.108	0	bcg_r_peak	R	Pulse Artifact	34277
+137.944	0	bcg_r_peak	R	Pulse Artifact	34486
+138	0	fmri_volume_trigger	R128	Response	34500
+138.024	0	left_hand_motor_imagery	S 4	Stimulus	34506
+138.524	0	left_hand_motor_imagery	S 4	Stimulus	34631
+138.792	0	bcg_r_peak	R	Pulse Artifact	34698
+139.024	0	left_hand_motor_imagery	S 4	Stimulus	34756
+139.524	0	left_hand_motor_imagery	S 4	Stimulus	34881
+139.676	0	bcg_r_peak	R	Pulse Artifact	34919
+140	0	fmri_volume_trigger	R128	Response	35000
+140.024	0	left_hand_motor_imagery	S 4	Stimulus	35006
+140.524	0	left_hand_motor_imagery	S 4	Stimulus	35131
+140.544	0	bcg_r_peak	R	Pulse Artifact	35136
+141.4	0	bcg_r_peak	R	Pulse Artifact	35350
+142	0	fmri_volume_trigger	R128	Response	35500
+142.264	0	bcg_r_peak	R	Pulse Artifact	35566
+143.14	0	bcg_r_peak	R	Pulse Artifact	35785
+143.984	0	bcg_r_peak	R	Pulse Artifact	35996
+144	0	fmri_volume_trigger	R128	Response	36000
+144.808	0	bcg_r_peak	R	Pulse Artifact	36202
+145.648	0	bcg_r_peak	R	Pulse Artifact	36412
+146	0	fmri_volume_trigger	R128	Response	36500
+146.512	0	bcg_r_peak	R	Pulse Artifact	36628
+147.364	0	bcg_r_peak	R	Pulse Artifact	36841
+148	0	fmri_volume_trigger	R128	Response	37000
+148.184	0	bcg_r_peak	R	Pulse Artifact	37046
+148.972	0	bcg_r_peak	R	Pulse Artifact	37243
+149.704	0	bcg_r_peak	R	Pulse Artifact	37426
+150	0	fmri_volume_trigger	R128	Response	37500
+150.444	0	bcg_r_peak	R	Pulse Artifact	37611
+151.256	0	bcg_r_peak	R	Pulse Artifact	37814
+152	0	fmri_volume_trigger	R128	Response	38000
+152.116	0	bcg_r_peak	R	Pulse Artifact	38029
+152.992	0	bcg_r_peak	R	Pulse Artifact	38248
+153.86	0	bcg_r_peak	R	Pulse Artifact	38465
+154	0	fmri_volume_trigger	R128	Response	38500
+154.764	0	bcg_r_peak	R	Pulse Artifact	38691
+155.676	0	bcg_r_peak	R	Pulse Artifact	38919
+156	0	fmri_volume_trigger	R128	Response	39000
+156.572	0	bcg_r_peak	R	Pulse Artifact	39143
+157.112	0	instruction_motor_execution	S 32	Stimulus	39278
+157.424	0	bcg_r_peak	R	Pulse Artifact	39356
+158	0	fmri_volume_trigger	R128	Response	39500
+158.272	0	bcg_r_peak	R	Pulse Artifact	39568
+159.116	0	bcg_r_peak	R	Pulse Artifact	39779
+159.952	0	bcg_r_peak	R	Pulse Artifact	39988
+160	0	fmri_volume_trigger	R128	Response	40000
+160.78	0	bcg_r_peak	R	Pulse Artifact	40195
+161.024	0	right_hand_motor_execution	S 1	Stimulus	40256
+161.524	0	right_hand_motor_execution	S 1	Stimulus	40381
+161.592	0	bcg_r_peak	R	Pulse Artifact	40398
+162	0	fmri_volume_trigger	R128	Response	40500
+162.024	0	right_hand_motor_execution	S 1	Stimulus	40506
+162.452	0	bcg_r_peak	R	Pulse Artifact	40613
+162.524	0	right_hand_motor_execution	S 1	Stimulus	40631
+163.024	0	right_hand_motor_execution	S 1	Stimulus	40756
+163.328	0	bcg_r_peak	R	Pulse Artifact	40832
+163.524	0	right_hand_motor_execution	S 1	Stimulus	40881
+164	0	fmri_volume_trigger	R128	Response	41000
+164.196	0	bcg_r_peak	R	Pulse Artifact	41049
+165.036	0	bcg_r_peak	R	Pulse Artifact	41259
+165.896	0	bcg_r_peak	R	Pulse Artifact	41474
+166	0	fmri_volume_trigger	R128	Response	41500
+166.024	0	right_hand_motor_execution	S 1	Stimulus	41506
+166.524	0	right_hand_motor_execution	S 1	Stimulus	41631
+166.78	0	bcg_r_peak	R	Pulse Artifact	41695
+167.024	0	right_hand_motor_execution	S 1	Stimulus	41756
+167.524	0	right_hand_motor_execution	S 1	Stimulus	41881
+167.668	0	bcg_r_peak	R	Pulse Artifact	41917
+168	0	fmri_volume_trigger	R128	Response	42000
+168.024	0	right_hand_motor_execution	S 1	Stimulus	42006
+168.524	0	right_hand_motor_execution	S 1	Stimulus	42131
+168.532	0	bcg_r_peak	R	Pulse Artifact	42133
+169.38	0	bcg_r_peak	R	Pulse Artifact	42345
+170	0	fmri_volume_trigger	R128	Response	42500
+170.24	0	bcg_r_peak	R	Pulse Artifact	42560
+171.024	0	right_hand_motor_execution	S 1	Stimulus	42756
+171.1	0	bcg_r_peak	R	Pulse Artifact	42775
+171.524	0	right_hand_motor_execution	S 1	Stimulus	42881
+171.948	0	bcg_r_peak	R	Pulse Artifact	42987
+172	0	fmri_volume_trigger	R128	Response	43000
+172.024	0	right_hand_motor_execution	S 1	Stimulus	43006
+172.524	0	right_hand_motor_execution	S 1	Stimulus	43131
+172.816	0	bcg_r_peak	R	Pulse Artifact	43204
+173.024	0	right_hand_motor_execution	S 1	Stimulus	43256
+173.524	0	right_hand_motor_execution	S 1	Stimulus	43381
+173.676	0	bcg_r_peak	R	Pulse Artifact	43419
+174	0	fmri_volume_trigger	R128	Response	43500
+174.532	0	bcg_r_peak	R	Pulse Artifact	43633
+175.384	0	bcg_r_peak	R	Pulse Artifact	43846
+176	0	fmri_volume_trigger	R128	Response	44000
+176.024	0	right_hand_motor_execution	S 1	Stimulus	44006
+176.228	0	bcg_r_peak	R	Pulse Artifact	44057
+176.524	0	right_hand_motor_execution	S 1	Stimulus	44131
+177.024	0	right_hand_motor_execution	S 1	Stimulus	44256
+177.1	0	bcg_r_peak	R	Pulse Artifact	44275
+177.524	0	right_hand_motor_execution	S 1	Stimulus	44381
+177.968	0	bcg_r_peak	R	Pulse Artifact	44492
+178	0	fmri_volume_trigger	R128	Response	44500
+178.024	0	right_hand_motor_execution	S 1	Stimulus	44506
+178.524	0	right_hand_motor_execution	S 1	Stimulus	44631
+178.824	0	bcg_r_peak	R	Pulse Artifact	44706
+179.656	0	bcg_r_peak	R	Pulse Artifact	44914
+180	0	fmri_volume_trigger	R128	Response	45000
+180.508	0	bcg_r_peak	R	Pulse Artifact	45127
+181.368	0	bcg_r_peak	R	Pulse Artifact	45342
+182	0	fmri_volume_trigger	R128	Response	45500
+182.236	0	bcg_r_peak	R	Pulse Artifact	45559
+183.072	0	bcg_r_peak	R	Pulse Artifact	45768
+183.912	0	bcg_r_peak	R	Pulse Artifact	45978
+184	0	fmri_volume_trigger	R128	Response	46000
+184.756	0	bcg_r_peak	R	Pulse Artifact	46189
+185.596	0	bcg_r_peak	R	Pulse Artifact	46399
+186	0	fmri_volume_trigger	R128	Response	46500
+186.42	0	bcg_r_peak	R	Pulse Artifact	46605
+187.256	0	bcg_r_peak	R	Pulse Artifact	46814
+188	0	fmri_volume_trigger	R128	Response	47000
+188.084	0	bcg_r_peak	R	Pulse Artifact	47021
+188.904	0	bcg_r_peak	R	Pulse Artifact	47226
+189.704	0	bcg_r_peak	R	Pulse Artifact	47426
+190	0	fmri_volume_trigger	R128	Response	47500
+190.508	0	bcg_r_peak	R	Pulse Artifact	47627
+191.336	0	bcg_r_peak	R	Pulse Artifact	47834
+192	0	fmri_volume_trigger	R128	Response	48000
+192.172	0	bcg_r_peak	R	Pulse Artifact	48043
+193.008	0	bcg_r_peak	R	Pulse Artifact	48252
+193.832	0	bcg_r_peak	R	Pulse Artifact	48458
+194	0	fmri_volume_trigger	R128	Response	48500
+194.68	0	bcg_r_peak	R	Pulse Artifact	48670
+195.116	0	instruction_motor_imagery	S 48	Stimulus	48779
+195.536	0	bcg_r_peak	R	Pulse Artifact	48884
+196	0	fmri_volume_trigger	R128	Response	49000
+196.404	0	bcg_r_peak	R	Pulse Artifact	49101
+197.236	0	bcg_r_peak	R	Pulse Artifact	49309
+198	0	fmri_volume_trigger	R128	Response	49500
+198.048	0	bcg_r_peak	R	Pulse Artifact	49512
+198.884	0	bcg_r_peak	R	Pulse Artifact	49721
+199.024	0	right_hand_motor_imagery	S 2	Stimulus	49756
+199.524	0	right_hand_motor_imagery	S 2	Stimulus	49881
+199.736	0	bcg_r_peak	R	Pulse Artifact	49934
+200	0	fmri_volume_trigger	R128	Response	50000
+200.024	0	right_hand_motor_imagery	S 2	Stimulus	50006
+200.524	0	right_hand_motor_imagery	S 2	Stimulus	50131
+200.592	0	bcg_r_peak	R	Pulse Artifact	50148
+201.024	0	right_hand_motor_imagery	S 2	Stimulus	50256
+201.448	0	bcg_r_peak	R	Pulse Artifact	50362
+201.524	0	right_hand_motor_imagery	S 2	Stimulus	50381
+202	0	fmri_volume_trigger	R128	Response	50500
+202.32	0	bcg_r_peak	R	Pulse Artifact	50580
+203.192	0	bcg_r_peak	R	Pulse Artifact	50798
+204	0	fmri_volume_trigger	R128	Response	51000
+204.024	0	right_hand_motor_imagery	S 2	Stimulus	51006
+204.052	0	bcg_r_peak	R	Pulse Artifact	51013
+204.524	0	right_hand_motor_imagery	S 2	Stimulus	51131
+204.928	0	bcg_r_peak	R	Pulse Artifact	51232
+205.024	0	right_hand_motor_imagery	S 2	Stimulus	51256
+205.524	0	right_hand_motor_imagery	S 2	Stimulus	51381
+205.816	0	bcg_r_peak	R	Pulse Artifact	51454
+206	0	fmri_volume_trigger	R128	Response	51500
+206.024	0	right_hand_motor_imagery	S 2	Stimulus	51506
+206.524	0	right_hand_motor_imagery	S 2	Stimulus	51631
+206.708	0	bcg_r_peak	R	Pulse Artifact	51677
+207.596	0	bcg_r_peak	R	Pulse Artifact	51899
+208	0	fmri_volume_trigger	R128	Response	52000
+208.456	0	bcg_r_peak	R	Pulse Artifact	52114
+209.024	0	right_hand_motor_imagery	S 2	Stimulus	52256
+209.324	0	bcg_r_peak	R	Pulse Artifact	52331
+209.524	0	right_hand_motor_imagery	S 2	Stimulus	52381
+210	0	fmri_volume_trigger	R128	Response	52500
+210.024	0	right_hand_motor_imagery	S 2	Stimulus	52506
+210.204	0	bcg_r_peak	R	Pulse Artifact	52551
+210.524	0	right_hand_motor_imagery	S 2	Stimulus	52631
+211.024	0	right_hand_motor_imagery	S 2	Stimulus	52756
+211.092	0	bcg_r_peak	R	Pulse Artifact	52773
+211.524	0	right_hand_motor_imagery	S 2	Stimulus	52881
+211.948	0	bcg_r_peak	R	Pulse Artifact	52987
+212	0	fmri_volume_trigger	R128	Response	53000
+212.784	0	bcg_r_peak	R	Pulse Artifact	53196
+213.648	0	bcg_r_peak	R	Pulse Artifact	53412
+214	0	fmri_volume_trigger	R128	Response	53500
+214.024	0	right_hand_motor_imagery	S 2	Stimulus	53506
+214.5	0	bcg_r_peak	R	Pulse Artifact	53625
+214.524	0	right_hand_motor_imagery	S 2	Stimulus	53631
+215.024	0	right_hand_motor_imagery	S 2	Stimulus	53756
+215.352	0	bcg_r_peak	R	Pulse Artifact	53838
+215.524	0	right_hand_motor_imagery	S 2	Stimulus	53881
+216	0	fmri_volume_trigger	R128	Response	54000
+216.024	0	right_hand_motor_imagery	S 2	Stimulus	54006
+216.208	0	bcg_r_peak	R	Pulse Artifact	54052
+216.524	0	right_hand_motor_imagery	S 2	Stimulus	54131
+217.092	0	bcg_r_peak	R	Pulse Artifact	54273
+217.968	0	bcg_r_peak	R	Pulse Artifact	54492
+218	0	fmri_volume_trigger	R128	Response	54500
+218.828	0	bcg_r_peak	R	Pulse Artifact	54707
+219.688	0	bcg_r_peak	R	Pulse Artifact	54922
+220	0	fmri_volume_trigger	R128	Response	55000
+220.568	0	bcg_r_peak	R	Pulse Artifact	55142
+221.436	0	bcg_r_peak	R	Pulse Artifact	55359
+222	0	fmri_volume_trigger	R128	Response	55500
+222.28	0	bcg_r_peak	R	Pulse Artifact	55570
+223.128	0	bcg_r_peak	R	Pulse Artifact	55782
+224	0	fmri_volume_trigger	R128	Response	56000
+224.004	0	bcg_r_peak	R	Pulse Artifact	56001
+224.888	0	bcg_r_peak	R	Pulse Artifact	56222
+225.752	0	bcg_r_peak	R	Pulse Artifact	56438
+226	0	fmri_volume_trigger	R128	Response	56500
+226.596	0	bcg_r_peak	R	Pulse Artifact	56649
+227.448	0	bcg_r_peak	R	Pulse Artifact	56862
+228	0	fmri_volume_trigger	R128	Response	57000
+228.32	0	bcg_r_peak	R	Pulse Artifact	57080
+229.176	0	bcg_r_peak	R	Pulse Artifact	57294
+230	0	fmri_volume_trigger	R128	Response	57500
+230.02	0	bcg_r_peak	R	Pulse Artifact	57505
+230.876	0	bcg_r_peak	R	Pulse Artifact	57719
+231.676	0	bcg_r_peak	R	Pulse Artifact	57919
+232	0	fmri_volume_trigger	R128	Response	58000
+232.424	0	bcg_r_peak	R	Pulse Artifact	58106
+233.112	0	instruction_motor_execution	S 32	Stimulus	58278
+233.172	0	bcg_r_peak	R	Pulse Artifact	58293
+233.952	0	bcg_r_peak	R	Pulse Artifact	58488
+234	0	fmri_volume_trigger	R128	Response	58500
+234.772	0	bcg_r_peak	R	Pulse Artifact	58693
+235.584	0	bcg_r_peak	R	Pulse Artifact	58896
+236	0	fmri_volume_trigger	R128	Response	59000
+236.396	0	bcg_r_peak	R	Pulse Artifact	59099
+237.024	0	right_hand_motor_execution	S 1	Stimulus	59256
+237.228	0	bcg_r_peak	R	Pulse Artifact	59307
+237.524	0	right_hand_motor_execution	S 1	Stimulus	59381
+238	0	fmri_volume_trigger	R128	Response	59500
+238.024	0	right_hand_motor_execution	S 1	Stimulus	59506
+238.092	0	bcg_r_peak	R	Pulse Artifact	59523
+238.524	0	right_hand_motor_execution	S 1	Stimulus	59631
+238.9	0	bcg_r_peak	R	Pulse Artifact	59725
+239.024	0	right_hand_motor_execution	S 1	Stimulus	59756
+239.524	0	right_hand_motor_execution	S 1	Stimulus	59881
+239.692	0	bcg_r_peak	R	Pulse Artifact	59923
+240	0	fmri_volume_trigger	R128	Response	60000
+240.472	0	bcg_r_peak	R	Pulse Artifact	60118
+241.252	0	bcg_r_peak	R	Pulse Artifact	60313
+242	0	fmri_volume_trigger	R128	Response	60500
+242.024	0	right_hand_motor_execution	S 1	Stimulus	60506
+242.04	0	bcg_r_peak	R	Pulse Artifact	60510
+242.524	0	right_hand_motor_execution	S 1	Stimulus	60631
+242.84	0	bcg_r_peak	R	Pulse Artifact	60710
+243.024	0	right_hand_motor_execution	S 1	Stimulus	60756
+243.524	0	right_hand_motor_execution	S 1	Stimulus	60881
+243.648	0	bcg_r_peak	R	Pulse Artifact	60912
+244	0	fmri_volume_trigger	R128	Response	61000
+244.024	0	right_hand_motor_execution	S 1	Stimulus	61006
+244.452	0	bcg_r_peak	R	Pulse Artifact	61113
+244.524	0	right_hand_motor_execution	S 1	Stimulus	61131
+245.276	0	bcg_r_peak	R	Pulse Artifact	61319
+246	0	fmri_volume_trigger	R128	Response	61500
+246.076	0	bcg_r_peak	R	Pulse Artifact	61519
+246.896	0	bcg_r_peak	R	Pulse Artifact	61724
+247.024	0	right_hand_motor_execution	S 1	Stimulus	61756
+247.524	0	right_hand_motor_execution	S 1	Stimulus	61881
+247.744	0	bcg_r_peak	R	Pulse Artifact	61936
+248	0	fmri_volume_trigger	R128	Response	62000
+248.024	0	right_hand_motor_execution	S 1	Stimulus	62006
+248.524	0	right_hand_motor_execution	S 1	Stimulus	62131
+248.572	0	bcg_r_peak	R	Pulse Artifact	62143
+249.024	0	right_hand_motor_execution	S 1	Stimulus	62256
+249.356	0	bcg_r_peak	R	Pulse Artifact	62339
+249.524	0	right_hand_motor_execution	S 1	Stimulus	62381
+250	0	fmri_volume_trigger	R128	Response	62500
+250.18	0	bcg_r_peak	R	Pulse Artifact	62545
+250.984	0	bcg_r_peak	R	Pulse Artifact	62746
+251.812	0	bcg_r_peak	R	Pulse Artifact	62953
+252	0	fmri_volume_trigger	R128	Response	63000
+252.024	0	right_hand_motor_execution	S 1	Stimulus	63006
+252.524	0	right_hand_motor_execution	S 1	Stimulus	63131
+252.632	0	bcg_r_peak	R	Pulse Artifact	63158
+253.024	0	right_hand_motor_execution	S 1	Stimulus	63256
+253.436	0	bcg_r_peak	R	Pulse Artifact	63359
+253.524	0	right_hand_motor_execution	S 1	Stimulus	63381
+254	0	fmri_volume_trigger	R128	Response	63500
+254.024	0	right_hand_motor_execution	S 1	Stimulus	63506
+254.244	0	bcg_r_peak	R	Pulse Artifact	63561
+254.524	0	right_hand_motor_execution	S 1	Stimulus	63631
+255.056	0	bcg_r_peak	R	Pulse Artifact	63764
+255.876	0	bcg_r_peak	R	Pulse Artifact	63969
+256	0	fmri_volume_trigger	R128	Response	64000
+256.676	0	bcg_r_peak	R	Pulse Artifact	64169
+257.488	0	bcg_r_peak	R	Pulse Artifact	64372
+258	0	fmri_volume_trigger	R128	Response	64500
+258.316	0	bcg_r_peak	R	Pulse Artifact	64579
+259.184	0	bcg_r_peak	R	Pulse Artifact	64796
+260	0	fmri_volume_trigger	R128	Response	65000
+260.04	0	bcg_r_peak	R	Pulse Artifact	65010
+260.864	0	bcg_r_peak	R	Pulse Artifact	65216
+261.692	0	bcg_r_peak	R	Pulse Artifact	65423
+262	0	fmri_volume_trigger	R128	Response	65500
+262.524	0	bcg_r_peak	R	Pulse Artifact	65631
+263.352	0	bcg_r_peak	R	Pulse Artifact	65838
+264	0	fmri_volume_trigger	R128	Response	66000
+264.16	0	bcg_r_peak	R	Pulse Artifact	66040
+264.984	0	bcg_r_peak	R	Pulse Artifact	66246
+265.828	0	bcg_r_peak	R	Pulse Artifact	66457
+266	0	fmri_volume_trigger	R128	Response	66500
+266.7	0	bcg_r_peak	R	Pulse Artifact	66675
+267.568	0	bcg_r_peak	R	Pulse Artifact	66892
+268	0	fmri_volume_trigger	R128	Response	67000
+268.424	0	bcg_r_peak	R	Pulse Artifact	67106
+269.3	0	bcg_r_peak	R	Pulse Artifact	67325
+270	0	fmri_volume_trigger	R128	Response	67500
+270.18	0	bcg_r_peak	R	Pulse Artifact	67545
+271.04	0	bcg_r_peak	R	Pulse Artifact	67760
+271.112	0	instruction_motor_imagery	S 48	Stimulus	67778
+271.884	0	bcg_r_peak	R	Pulse Artifact	67971
+272	0	fmri_volume_trigger	R128	Response	68000
+272.752	0	bcg_r_peak	R	Pulse Artifact	68188
+273.624	0	bcg_r_peak	R	Pulse Artifact	68406
+274	0	fmri_volume_trigger	R128	Response	68500
+274.488	0	bcg_r_peak	R	Pulse Artifact	68622
+275.024	0	right_hand_motor_imagery	S 2	Stimulus	68756
+275.36	0	bcg_r_peak	R	Pulse Artifact	68840
+275.524	0	right_hand_motor_imagery	S 2	Stimulus	68881
+276	0	fmri_volume_trigger	R128	Response	69000
+276.024	0	right_hand_motor_imagery	S 2	Stimulus	69006
+276.244	0	bcg_r_peak	R	Pulse Artifact	69061
+276.524	0	right_hand_motor_imagery	S 2	Stimulus	69131
+277.024	0	right_hand_motor_imagery	S 2	Stimulus	69256
+277.132	0	bcg_r_peak	R	Pulse Artifact	69283
+277.524	0	right_hand_motor_imagery	S 2	Stimulus	69381
+278	0	fmri_volume_trigger	R128	Response	69500
+278	0	bcg_r_peak	R	Pulse Artifact	69500
+278.856	0	bcg_r_peak	R	Pulse Artifact	69714
+279.696	0	bcg_r_peak	R	Pulse Artifact	69924
+280	0	fmri_volume_trigger	R128	Response	70000
+280.024	0	right_hand_motor_imagery	S 2	Stimulus	70006
+280.524	0	right_hand_motor_imagery	S 2	Stimulus	70131
+280.56	0	bcg_r_peak	R	Pulse Artifact	70140
+281.024	0	right_hand_motor_imagery	S 2	Stimulus	70256
+281.464	0	bcg_r_peak	R	Pulse Artifact	70366
+281.524	0	right_hand_motor_imagery	S 2	Stimulus	70381
+282	0	fmri_volume_trigger	R128	Response	70500
+282.024	0	right_hand_motor_imagery	S 2	Stimulus	70506
+282.396	0	bcg_r_peak	R	Pulse Artifact	70599
+282.524	0	right_hand_motor_imagery	S 2	Stimulus	70631
+283.304	0	bcg_r_peak	R	Pulse Artifact	70826
+284	0	fmri_volume_trigger	R128	Response	71000
+284.2	0	bcg_r_peak	R	Pulse Artifact	71050
+285.024	0	right_hand_motor_imagery	S 2	Stimulus	71256
+285.124	0	bcg_r_peak	R	Pulse Artifact	71281
+285.524	0	right_hand_motor_imagery	S 2	Stimulus	71381
+286	0	fmri_volume_trigger	R128	Response	71500
+286.024	0	right_hand_motor_imagery	S 2	Stimulus	71506
+286.06	0	bcg_r_peak	R	Pulse Artifact	71515
+286.524	0	right_hand_motor_imagery	S 2	Stimulus	71631
+286.98	0	bcg_r_peak	R	Pulse Artifact	71745
+287.024	0	right_hand_motor_imagery	S 2	Stimulus	71756
+287.524	0	right_hand_motor_imagery	S 2	Stimulus	71881
+287.872	0	bcg_r_peak	R	Pulse Artifact	71968
+288	0	fmri_volume_trigger	R128	Response	72000
+288.784	0	bcg_r_peak	R	Pulse Artifact	72196
+289.704	0	bcg_r_peak	R	Pulse Artifact	72426
+290	0	fmri_volume_trigger	R128	Response	72500
+290.024	0	right_hand_motor_imagery	S 2	Stimulus	72506
+290.524	0	right_hand_motor_imagery	S 2	Stimulus	72631
+290.596	0	bcg_r_peak	R	Pulse Artifact	72649
+291.024	0	right_hand_motor_imagery	S 2	Stimulus	72756
+291.476	0	bcg_r_peak	R	Pulse Artifact	72869
+291.524	0	right_hand_motor_imagery	S 2	Stimulus	72881
+292	0	fmri_volume_trigger	R128	Response	73000
+292.024	0	right_hand_motor_imagery	S 2	Stimulus	73006
+292.38	0	bcg_r_peak	R	Pulse Artifact	73095
+292.524	0	right_hand_motor_imagery	S 2	Stimulus	73131
+293.308	0	bcg_r_peak	R	Pulse Artifact	73327
+294	0	fmri_volume_trigger	R128	Response	73500
+294.236	0	bcg_r_peak	R	Pulse Artifact	73559
+295.14	0	bcg_r_peak	R	Pulse Artifact	73785
+296	0	fmri_volume_trigger	R128	Response	74000
+296.064	0	bcg_r_peak	R	Pulse Artifact	74016
+296.988	0	bcg_r_peak	R	Pulse Artifact	74247
+297.876	0	bcg_r_peak	R	Pulse Artifact	74469
+298	0	fmri_volume_trigger	R128	Response	74500
+298.744	0	bcg_r_peak	R	Pulse Artifact	74686
+299.632	0	bcg_r_peak	R	Pulse Artifact	74908
+300	0	fmri_volume_trigger	R128	Response	75000
+300.544	0	bcg_r_peak	R	Pulse Artifact	75136
+301.428	0	bcg_r_peak	R	Pulse Artifact	75357
+302	0	fmri_volume_trigger	R128	Response	75500
+302.28	0	bcg_r_peak	R	Pulse Artifact	75570
+303.108	0	bcg_r_peak	R	Pulse Artifact	75777
+303.936	0	bcg_r_peak	R	Pulse Artifact	75984
+304	0	fmri_volume_trigger	R128	Response	76000
+304.784	0	bcg_r_peak	R	Pulse Artifact	76196
+305.684	0	bcg_r_peak	R	Pulse Artifact	76421
+306	0	fmri_volume_trigger	R128	Response	76500
+306.604	0	bcg_r_peak	R	Pulse Artifact	76651
+307.476	0	bcg_r_peak	R	Pulse Artifact	76869
+308	0	fmri_volume_trigger	R128	Response	77000
+308.352	0	bcg_r_peak	R	Pulse Artifact	77088
+309.108	0	instruction_motor_execution	S 32	Stimulus	77277
+309.236	0	bcg_r_peak	R	Pulse Artifact	77309
+310	0	fmri_volume_trigger	R128	Response	77500
+310.116	0	bcg_r_peak	R	Pulse Artifact	77529
+310.98	0	bcg_r_peak	R	Pulse Artifact	77745
+311.84	0	bcg_r_peak	R	Pulse Artifact	77960
+312	0	fmri_volume_trigger	R128	Response	78000
+312.7	0	bcg_r_peak	R	Pulse Artifact	78175
+313.024	0	left_hand_motor_execution	S 3	Stimulus	78256
+313.524	0	left_hand_motor_execution	S 3	Stimulus	78381
+313.544	0	bcg_r_peak	R	Pulse Artifact	78386
+314	0	fmri_volume_trigger	R128	Response	78500
+314.024	0	left_hand_motor_execution	S 3	Stimulus	78506
+314.368	0	bcg_r_peak	R	Pulse Artifact	78592
+314.524	0	left_hand_motor_execution	S 3	Stimulus	78631
+315.024	0	left_hand_motor_execution	S 3	Stimulus	78756
+315.188	0	bcg_r_peak	R	Pulse Artifact	78797
+315.524	0	left_hand_motor_execution	S 3	Stimulus	78881
+316	0	fmri_volume_trigger	R128	Response	79000
+316.008	0	bcg_r_peak	R	Pulse Artifact	79002
+316.844	0	bcg_r_peak	R	Pulse Artifact	79211
+317.648	0	bcg_r_peak	R	Pulse Artifact	79412
+318	0	fmri_volume_trigger	R128	Response	79500
+318.024	0	left_hand_motor_execution	S 3	Stimulus	79506
+318.464	0	bcg_r_peak	R	Pulse Artifact	79616
+318.524	0	left_hand_motor_execution	S 3	Stimulus	79631
+319.024	0	left_hand_motor_execution	S 3	Stimulus	79756
+319.272	0	bcg_r_peak	R	Pulse Artifact	79818
+319.524	0	left_hand_motor_execution	S 3	Stimulus	79881
+320	0	fmri_volume_trigger	R128	Response	80000
+320.024	0	left_hand_motor_execution	S 3	Stimulus	80006
+320.124	0	bcg_r_peak	R	Pulse Artifact	80031
+320.524	0	left_hand_motor_execution	S 3	Stimulus	80131
+320.936	0	bcg_r_peak	R	Pulse Artifact	80234
+321.756	0	bcg_r_peak	R	Pulse Artifact	80439
+322	0	fmri_volume_trigger	R128	Response	80500
+322.58	0	bcg_r_peak	R	Pulse Artifact	80645
+323.024	0	left_hand_motor_execution	S 3	Stimulus	80756
+323.416	0	bcg_r_peak	R	Pulse Artifact	80854
+323.524	0	left_hand_motor_execution	S 3	Stimulus	80881
+324	0	fmri_volume_trigger	R128	Response	81000
+324.024	0	left_hand_motor_execution	S 3	Stimulus	81006
+324.204	0	bcg_r_peak	R	Pulse Artifact	81051
+324.524	0	left_hand_motor_execution	S 3	Stimulus	81131
+324.988	0	bcg_r_peak	R	Pulse Artifact	81247
+325.024	0	left_hand_motor_execution	S 3	Stimulus	81256
+325.524	0	left_hand_motor_execution	S 3	Stimulus	81381
+325.792	0	bcg_r_peak	R	Pulse Artifact	81448
+326	0	fmri_volume_trigger	R128	Response	81500
+326.596	0	bcg_r_peak	R	Pulse Artifact	81649
+327.396	0	bcg_r_peak	R	Pulse Artifact	81849
+328	0	fmri_volume_trigger	R128	Response	82000
+328.024	0	left_hand_motor_execution	S 3	Stimulus	82006
+328.18	0	bcg_r_peak	R	Pulse Artifact	82045
+328.524	0	left_hand_motor_execution	S 3	Stimulus	82131
+328.996	0	bcg_r_peak	R	Pulse Artifact	82249
+329.024	0	left_hand_motor_execution	S 3	Stimulus	82256
+329.524	0	left_hand_motor_execution	S 3	Stimulus	82381
+329.804	0	bcg_r_peak	R	Pulse Artifact	82451
+330	0	fmri_volume_trigger	R128	Response	82500
+330.024	0	left_hand_motor_execution	S 3	Stimulus	82506
+330.524	0	left_hand_motor_execution	S 3	Stimulus	82631
+330.616	0	bcg_r_peak	R	Pulse Artifact	82654
+331.404	0	bcg_r_peak	R	Pulse Artifact	82851
+332	0	fmri_volume_trigger	R128	Response	83000
+332.2	0	bcg_r_peak	R	Pulse Artifact	83050
+332.996	0	bcg_r_peak	R	Pulse Artifact	83249
+333.784	0	bcg_r_peak	R	Pulse Artifact	83446
+334	0	fmri_volume_trigger	R128	Response	83500
+334.56	0	bcg_r_peak	R	Pulse Artifact	83640
+335.364	0	bcg_r_peak	R	Pulse Artifact	83841
+336	0	fmri_volume_trigger	R128	Response	84000
+336.14	0	bcg_r_peak	R	Pulse Artifact	84035
+336.876	0	bcg_r_peak	R	Pulse Artifact	84219
+337.592	0	bcg_r_peak	R	Pulse Artifact	84398
+338	0	fmri_volume_trigger	R128	Response	84500
+338.312	0	bcg_r_peak	R	Pulse Artifact	84578
+339.036	0	bcg_r_peak	R	Pulse Artifact	84759
+339.828	0	bcg_r_peak	R	Pulse Artifact	84957
+340	0	fmri_volume_trigger	R128	Response	85000
+340.636	0	bcg_r_peak	R	Pulse Artifact	85159
+341.432	0	bcg_r_peak	R	Pulse Artifact	85358
+342	0	fmri_volume_trigger	R128	Response	85500
+342.24	0	bcg_r_peak	R	Pulse Artifact	85560
+343.068	0	bcg_r_peak	R	Pulse Artifact	85767
+343.892	0	bcg_r_peak	R	Pulse Artifact	85973
+344	0	fmri_volume_trigger	R128	Response	86000
+344.68	0	bcg_r_peak	R	Pulse Artifact	86170
+345.468	0	bcg_r_peak	R	Pulse Artifact	86367
+346	0	fmri_volume_trigger	R128	Response	86500
+346.272	0	bcg_r_peak	R	Pulse Artifact	86568
+347.096	0	bcg_r_peak	R	Pulse Artifact	86774
+347.112	0	instruction_motor_imagery	S 48	Stimulus	86778
+347.908	0	bcg_r_peak	R	Pulse Artifact	86977
+348	0	fmri_volume_trigger	R128	Response	87000
+348.692	0	bcg_r_peak	R	Pulse Artifact	87173
+349.496	0	bcg_r_peak	R	Pulse Artifact	87374
+350	0	fmri_volume_trigger	R128	Response	87500
+350.312	0	bcg_r_peak	R	Pulse Artifact	87578
+351.024	0	left_hand_motor_imagery	S 4	Stimulus	87756
+351.108	0	bcg_r_peak	R	Pulse Artifact	87777
+351.524	0	left_hand_motor_imagery	S 4	Stimulus	87881
+351.916	0	bcg_r_peak	R	Pulse Artifact	87979
+352	0	fmri_volume_trigger	R128	Response	88000
+352.024	0	left_hand_motor_imagery	S 4	Stimulus	88006
+352.52	0	left_hand_motor_imagery	S 4	Stimulus	88130
+352.732	0	bcg_r_peak	R	Pulse Artifact	88183
+353.024	0	left_hand_motor_imagery	S 4	Stimulus	88256
+353.524	0	left_hand_motor_imagery	S 4	Stimulus	88381
+353.572	0	bcg_r_peak	R	Pulse Artifact	88393
+354	0	fmri_volume_trigger	R128	Response	88500
+354.416	0	bcg_r_peak	R	Pulse Artifact	88604
+355.252	0	bcg_r_peak	R	Pulse Artifact	88813
+356	0	fmri_volume_trigger	R128	Response	89000
+356.024	0	left_hand_motor_imagery	S 4	Stimulus	89006
+356.08	0	bcg_r_peak	R	Pulse Artifact	89020
+356.524	0	left_hand_motor_imagery	S 4	Stimulus	89131
+356.932	0	bcg_r_peak	R	Pulse Artifact	89233
+357.024	0	left_hand_motor_imagery	S 4	Stimulus	89256
+357.524	0	left_hand_motor_imagery	S 4	Stimulus	89381
+357.788	0	bcg_r_peak	R	Pulse Artifact	89447
+358	0	fmri_volume_trigger	R128	Response	89500
+358.024	0	left_hand_motor_imagery	S 4	Stimulus	89506
+358.524	0	left_hand_motor_imagery	S 4	Stimulus	89631
+358.652	0	bcg_r_peak	R	Pulse Artifact	89663
+359.512	0	bcg_r_peak	R	Pulse Artifact	89878
+360	0	fmri_volume_trigger	R128	Response	90000
+360.332	0	bcg_r_peak	R	Pulse Artifact	90083
+361.024	0	left_hand_motor_imagery	S 4	Stimulus	90256
+361.168	0	bcg_r_peak	R	Pulse Artifact	90292
+361.524	0	left_hand_motor_imagery	S 4	Stimulus	90381
+362	0	fmri_volume_trigger	R128	Response	90500
+362.02	0	bcg_r_peak	R	Pulse Artifact	90505
+362.024	0	left_hand_motor_imagery	S 4	Stimulus	90506
+362.524	0	left_hand_motor_imagery	S 4	Stimulus	90631
+362.872	0	bcg_r_peak	R	Pulse Artifact	90718
+363.024	0	left_hand_motor_imagery	S 4	Stimulus	90756
+363.524	0	left_hand_motor_imagery	S 4	Stimulus	90881
+363.724	0	bcg_r_peak	R	Pulse Artifact	90931
+364	0	fmri_volume_trigger	R128	Response	91000
+364.564	0	bcg_r_peak	R	Pulse Artifact	91141
+365.432	0	bcg_r_peak	R	Pulse Artifact	91358
+366	0	fmri_volume_trigger	R128	Response	91500
+366.024	0	left_hand_motor_imagery	S 4	Stimulus	91506
+366.32	0	bcg_r_peak	R	Pulse Artifact	91580
+366.524	0	left_hand_motor_imagery	S 4	Stimulus	91631
+367.024	0	left_hand_motor_imagery	S 4	Stimulus	91756
+367.2	0	bcg_r_peak	R	Pulse Artifact	91800
+367.524	0	left_hand_motor_imagery	S 4	Stimulus	91881
+368	0	fmri_volume_trigger	R128	Response	92000
+368.024	0	left_hand_motor_imagery	S 4	Stimulus	92006
+368.064	0	bcg_r_peak	R	Pulse Artifact	92016
+368.524	0	left_hand_motor_imagery	S 4	Stimulus	92131
+368.936	0	bcg_r_peak	R	Pulse Artifact	92234
+369.832	0	bcg_r_peak	R	Pulse Artifact	92458
+370	0	fmri_volume_trigger	R128	Response	92500
+370.72	0	bcg_r_peak	R	Pulse Artifact	92680
+371.588	0	bcg_r_peak	R	Pulse Artifact	92897
+372	0	fmri_volume_trigger	R128	Response	93000
+372.468	0	bcg_r_peak	R	Pulse Artifact	93117
+373.356	0	bcg_r_peak	R	Pulse Artifact	93339
+374	0	fmri_volume_trigger	R128	Response	93500
+374.244	0	bcg_r_peak	R	Pulse Artifact	93561
+375.108	0	bcg_r_peak	R	Pulse Artifact	93777
+375.964	0	bcg_r_peak	R	Pulse Artifact	93991
+376	0	fmri_volume_trigger	R128	Response	94000
+376.836	0	bcg_r_peak	R	Pulse Artifact	94209
+377.7	0	bcg_r_peak	R	Pulse Artifact	94425
+378	0	fmri_volume_trigger	R128	Response	94500
+378.568	0	bcg_r_peak	R	Pulse Artifact	94642
+379.44	0	bcg_r_peak	R	Pulse Artifact	94860
+380	0	fmri_volume_trigger	R128	Response	95000
+380.352	0	bcg_r_peak	R	Pulse Artifact	95088
+381.24	0	bcg_r_peak	R	Pulse Artifact	95310
+382	0	fmri_volume_trigger	R128	Response	95500
+382.112	0	bcg_r_peak	R	Pulse Artifact	95528
+382.992	0	bcg_r_peak	R	Pulse Artifact	95748
+383.852	0	bcg_r_peak	R	Pulse Artifact	95963
+384	0	fmri_volume_trigger	R128	Response	96000
+384.644	0	bcg_r_peak	R	Pulse Artifact	96161
+385.112	0	instruction_motor_execution	S 32	Stimulus	96278
+385.388	0	bcg_r_peak	R	Pulse Artifact	96347
+386	0	fmri_volume_trigger	R128	Response	96500
+386.144	0	bcg_r_peak	R	Pulse Artifact	96536
+386.936	0	bcg_r_peak	R	Pulse Artifact	96734
+387.792	0	bcg_r_peak	R	Pulse Artifact	96948
+388	0	fmri_volume_trigger	R128	Response	97000
+388.696	0	bcg_r_peak	R	Pulse Artifact	97174
+389.02	0	right_foot_motor_execution	S 5	Stimulus	97255
+389.524	0	right_foot_motor_execution	S 5	Stimulus	97381
+389.576	0	bcg_r_peak	R	Pulse Artifact	97394
+390	0	fmri_volume_trigger	R128	Response	97500
+390.02	0	right_foot_motor_execution	S 5	Stimulus	97505
+390.472	0	bcg_r_peak	R	Pulse Artifact	97618
+390.52	0	right_foot_motor_execution	S 5	Stimulus	97630
+391.02	0	right_foot_motor_execution	S 5	Stimulus	97755
+391.356	0	bcg_r_peak	R	Pulse Artifact	97839
+391.52	0	right_foot_motor_execution	S 5	Stimulus	97880
+392	0	fmri_volume_trigger	R128	Response	98000
+392.232	0	bcg_r_peak	R	Pulse Artifact	98058
+393.068	0	bcg_r_peak	R	Pulse Artifact	98267
+393.9	0	bcg_r_peak	R	Pulse Artifact	98475
+394	0	fmri_volume_trigger	R128	Response	98500
+394.024	0	right_foot_motor_execution	S 5	Stimulus	98506
+394.524	0	right_foot_motor_execution	S 5	Stimulus	98631
+394.76	0	bcg_r_peak	R	Pulse Artifact	98690
+395.02	0	right_foot_motor_execution	S 5	Stimulus	98755
+395.52	0	right_foot_motor_execution	S 5	Stimulus	98880
+395.62	0	bcg_r_peak	R	Pulse Artifact	98905
+396	0	fmri_volume_trigger	R128	Response	99000
+396.02	0	right_foot_motor_execution	S 5	Stimulus	99005
+396.468	0	bcg_r_peak	R	Pulse Artifact	99117
+396.524	0	right_foot_motor_execution	S 5	Stimulus	99131
+397.32	0	bcg_r_peak	R	Pulse Artifact	99330
+398	0	fmri_volume_trigger	R128	Response	99500
+398.188	0	bcg_r_peak	R	Pulse Artifact	99547
+399.02	0	right_foot_motor_execution	S 5	Stimulus	99755
+399.092	0	bcg_r_peak	R	Pulse Artifact	99773
+399.52	0	right_foot_motor_execution	S 5	Stimulus	99880
+399.984	0	bcg_r_peak	R	Pulse Artifact	99996
+400	0	fmri_volume_trigger	R128	Response	100000
+400.02	0	right_foot_motor_execution	S 5	Stimulus	100005
+400.52	0	right_foot_motor_execution	S 5	Stimulus	100130
+400.844	0	bcg_r_peak	R	Pulse Artifact	100211
+401.02	0	right_foot_motor_execution	S 5	Stimulus	100255
+401.52	0	right_foot_motor_execution	S 5	Stimulus	100380
+401.724	0	bcg_r_peak	R	Pulse Artifact	100431
+402	0	fmri_volume_trigger	R128	Response	100500
+402.616	0	bcg_r_peak	R	Pulse Artifact	100654
+403.508	0	bcg_r_peak	R	Pulse Artifact	100877
+404	0	fmri_volume_trigger	R128	Response	101000
+404.02	0	right_foot_motor_execution	S 5	Stimulus	101005
+404.36	0	bcg_r_peak	R	Pulse Artifact	101090
+404.52	0	right_foot_motor_execution	S 5	Stimulus	101130
+405.024	0	right_foot_motor_execution	S 5	Stimulus	101256
+405.22	0	bcg_r_peak	R	Pulse Artifact	101305
+405.52	0	right_foot_motor_execution	S 5	Stimulus	101380
+406	0	fmri_volume_trigger	R128	Response	101500
+406.02	0	right_foot_motor_execution	S 5	Stimulus	101505
+406.088	0	bcg_r_peak	R	Pulse Artifact	101522
+406.524	0	right_foot_motor_execution	S 5	Stimulus	101631
+406.948	0	bcg_r_peak	R	Pulse Artifact	101737
+407.8	0	bcg_r_peak	R	Pulse Artifact	101950
+408	0	fmri_volume_trigger	R128	Response	102000
+408.644	0	bcg_r_peak	R	Pulse Artifact	102161
+409.504	0	bcg_r_peak	R	Pulse Artifact	102376
+410	0	fmri_volume_trigger	R128	Response	102500
+410.372	0	bcg_r_peak	R	Pulse Artifact	102593
+411.244	0	bcg_r_peak	R	Pulse Artifact	102811
+412	0	fmri_volume_trigger	R128	Response	103000
+412.076	0	bcg_r_peak	R	Pulse Artifact	103019
+412.864	0	bcg_r_peak	R	Pulse Artifact	103216
+413.656	0	bcg_r_peak	R	Pulse Artifact	103414
+414	0	fmri_volume_trigger	R128	Response	103500
+414.476	0	bcg_r_peak	R	Pulse Artifact	103619
+415.324	0	bcg_r_peak	R	Pulse Artifact	103831
+416	0	fmri_volume_trigger	R128	Response	104000
+416.18	0	bcg_r_peak	R	Pulse Artifact	104045
+417.024	0	bcg_r_peak	R	Pulse Artifact	104256
+417.86	0	bcg_r_peak	R	Pulse Artifact	104465
+418	0	fmri_volume_trigger	R128	Response	104500
+418.696	0	bcg_r_peak	R	Pulse Artifact	104674
+419.544	0	bcg_r_peak	R	Pulse Artifact	104886
+420	0	fmri_volume_trigger	R128	Response	105000
+420.404	0	bcg_r_peak	R	Pulse Artifact	105101
+421.268	0	bcg_r_peak	R	Pulse Artifact	105317
+422	0	fmri_volume_trigger	R128	Response	105500
+422.108	0	bcg_r_peak	R	Pulse Artifact	105527
+422.932	0	bcg_r_peak	R	Pulse Artifact	105733
+423.108	0	instruction_motor_imagery	S 48	Stimulus	105777
+423.772	0	bcg_r_peak	R	Pulse Artifact	105943
+424	0	fmri_volume_trigger	R128	Response	106000
+424.644	0	bcg_r_peak	R	Pulse Artifact	106161
+425.524	0	bcg_r_peak	R	Pulse Artifact	106381
+426	0	fmri_volume_trigger	R128	Response	106500
+426.376	0	bcg_r_peak	R	Pulse Artifact	106594
+427.02	0	right_foot_motor_imagery	S 6	Stimulus	106755
+427.212	0	bcg_r_peak	R	Pulse Artifact	106803
+427.52	0	right_foot_motor_imagery	S 6	Stimulus	106880
+428	0	fmri_volume_trigger	R128	Response	107000
+428.02	0	right_foot_motor_imagery	S 6	Stimulus	107005
+428.064	0	bcg_r_peak	R	Pulse Artifact	107016
+428.52	0	right_foot_motor_imagery	S 6	Stimulus	107130
+428.932	0	bcg_r_peak	R	Pulse Artifact	107233
+429.02	0	right_foot_motor_imagery	S 6	Stimulus	107255
+429.524	0	right_foot_motor_imagery	S 6	Stimulus	107381
+429.804	0	bcg_r_peak	R	Pulse Artifact	107451
+430	0	fmri_volume_trigger	R128	Response	107500
+430.66	0	bcg_r_peak	R	Pulse Artifact	107665
+431.516	0	bcg_r_peak	R	Pulse Artifact	107879
+432	0	fmri_volume_trigger	R128	Response	108000
+432.02	0	right_foot_motor_imagery	S 6	Stimulus	108005
+432.404	0	bcg_r_peak	R	Pulse Artifact	108101
+432.52	0	right_foot_motor_imagery	S 6	Stimulus	108130
+433.02	0	right_foot_motor_imagery	S 6	Stimulus	108255
+433.312	0	bcg_r_peak	R	Pulse Artifact	108328
+433.52	0	right_foot_motor_imagery	S 6	Stimulus	108380
+434	0	fmri_volume_trigger	R128	Response	108500
+434.02	0	right_foot_motor_imagery	S 6	Stimulus	108505
+434.2	0	bcg_r_peak	R	Pulse Artifact	108550
+434.52	0	right_foot_motor_imagery	S 6	Stimulus	108630
+435.068	0	bcg_r_peak	R	Pulse Artifact	108767
+435.94	0	bcg_r_peak	R	Pulse Artifact	108985
+436	0	fmri_volume_trigger	R128	Response	109000
+436.808	0	bcg_r_peak	R	Pulse Artifact	109202
+437.02	0	right_foot_motor_imagery	S 6	Stimulus	109255
+437.52	0	right_foot_motor_imagery	S 6	Stimulus	109380
+437.66	0	bcg_r_peak	R	Pulse Artifact	109415
+438	0	fmri_volume_trigger	R128	Response	109500
+438.02	0	right_foot_motor_imagery	S 6	Stimulus	109505
+438.508	0	bcg_r_peak	R	Pulse Artifact	109627
+438.52	0	right_foot_motor_imagery	S 6	Stimulus	109630
+439.02	0	right_foot_motor_imagery	S 6	Stimulus	109755
+439.368	0	bcg_r_peak	R	Pulse Artifact	109842
+439.52	0	right_foot_motor_imagery	S 6	Stimulus	109880
+440	0	fmri_volume_trigger	R128	Response	110000
+440.264	0	bcg_r_peak	R	Pulse Artifact	110066
+441.156	0	bcg_r_peak	R	Pulse Artifact	110289
+442	0	fmri_volume_trigger	R128	Response	110500
+442.02	0	right_foot_motor_imagery	S 6	Stimulus	110505
+442.024	0	bcg_r_peak	R	Pulse Artifact	110506
+442.52	0	right_foot_motor_imagery	S 6	Stimulus	110630
+442.86	0	bcg_r_peak	R	Pulse Artifact	110715
+443.02	0	right_foot_motor_imagery	S 6	Stimulus	110755
+443.52	0	right_foot_motor_imagery	S 6	Stimulus	110880
+443.732	0	bcg_r_peak	R	Pulse Artifact	110933
+444	0	fmri_volume_trigger	R128	Response	111000
+444.02	0	right_foot_motor_imagery	S 6	Stimulus	111005
+444.52	0	right_foot_motor_imagery	S 6	Stimulus	111130
+444.612	0	bcg_r_peak	R	Pulse Artifact	111153
+445.476	0	bcg_r_peak	R	Pulse Artifact	111369
+446	0	fmri_volume_trigger	R128	Response	111500
+446.332	0	bcg_r_peak	R	Pulse Artifact	111583
+447.216	0	bcg_r_peak	R	Pulse Artifact	111804
+448	0	fmri_volume_trigger	R128	Response	112000
+448.112	0	bcg_r_peak	R	Pulse Artifact	112028
+448.984	0	bcg_r_peak	R	Pulse Artifact	112246
+449.836	0	bcg_r_peak	R	Pulse Artifact	112459
+450	0	fmri_volume_trigger	R128	Response	112500
+450.716	0	bcg_r_peak	R	Pulse Artifact	112679
+451.616	0	bcg_r_peak	R	Pulse Artifact	112904
+452	0	fmri_volume_trigger	R128	Response	113000
+452.504	0	bcg_r_peak	R	Pulse Artifact	113126
+453.352	0	bcg_r_peak	R	Pulse Artifact	113338
+454	0	fmri_volume_trigger	R128	Response	113500
+454.212	0	bcg_r_peak	R	Pulse Artifact	113553
+455.1	0	bcg_r_peak	R	Pulse Artifact	113775
+455.988	0	bcg_r_peak	R	Pulse Artifact	113997
+456	0	fmri_volume_trigger	R128	Response	114000
+456.86	0	bcg_r_peak	R	Pulse Artifact	114215
+457.76	0	bcg_r_peak	R	Pulse Artifact	114440
+458	0	fmri_volume_trigger	R128	Response	114500
+458.664	0	bcg_r_peak	R	Pulse Artifact	114666
+459.556	0	bcg_r_peak	R	Pulse Artifact	114889
+460	0	fmri_volume_trigger	R128	Response	115000
+460.424	0	bcg_r_peak	R	Pulse Artifact	115106
+461.104	0	instruction_motor_execution	S 32	Stimulus	115276
+461.296	0	bcg_r_peak	R	Pulse Artifact	115324
+462	0	fmri_volume_trigger	R128	Response	115500
+462.184	0	bcg_r_peak	R	Pulse Artifact	115546
+463.064	0	bcg_r_peak	R	Pulse Artifact	115766
+463.924	0	bcg_r_peak	R	Pulse Artifact	115981
+464	0	fmri_volume_trigger	R128	Response	116000
+464.772	0	bcg_r_peak	R	Pulse Artifact	116193
+465.02	0	right_foot_motor_execution	S 5	Stimulus	116255
+465.52	0	right_foot_motor_execution	S 5	Stimulus	116380
+465.632	0	bcg_r_peak	R	Pulse Artifact	116408
+466	0	fmri_volume_trigger	R128	Response	116500
+466.02	0	right_foot_motor_execution	S 5	Stimulus	116505
+466.468	0	bcg_r_peak	R	Pulse Artifact	116617
+466.52	0	right_foot_motor_execution	S 5	Stimulus	116630
+467.02	0	right_foot_motor_execution	S 5	Stimulus	116755
+467.252	0	bcg_r_peak	R	Pulse Artifact	116813
+467.52	0	right_foot_motor_execution	S 5	Stimulus	116880
+467.996	0	bcg_r_peak	R	Pulse Artifact	116999
+468	0	fmri_volume_trigger	R128	Response	117000
+468.764	0	bcg_r_peak	R	Pulse Artifact	117191
+469.548	0	bcg_r_peak	R	Pulse Artifact	117387
+470	0	fmri_volume_trigger	R128	Response	117500
+470.02	0	right_foot_motor_execution	S 5	Stimulus	117505
+470.392	0	bcg_r_peak	R	Pulse Artifact	117598
+470.52	0	right_foot_motor_execution	S 5	Stimulus	117630
+471.02	0	right_foot_motor_execution	S 5	Stimulus	117755
+471.264	0	bcg_r_peak	R	Pulse Artifact	117816
+471.52	0	right_foot_motor_execution	S 5	Stimulus	117880
+472	0	fmri_volume_trigger	R128	Response	118000
+472.02	0	right_foot_motor_execution	S 5	Stimulus	118005
+472.112	0	bcg_r_peak	R	Pulse Artifact	118028
+472.52	0	right_foot_motor_execution	S 5	Stimulus	118130
+472.932	0	bcg_r_peak	R	Pulse Artifact	118233
+473.736	0	bcg_r_peak	R	Pulse Artifact	118434
+474	0	fmri_volume_trigger	R128	Response	118500
+474.544	0	bcg_r_peak	R	Pulse Artifact	118636
+475.02	0	right_foot_motor_execution	S 5	Stimulus	118755
+475.356	0	bcg_r_peak	R	Pulse Artifact	118839
+475.52	0	right_foot_motor_execution	S 5	Stimulus	118880
+476	0	fmri_volume_trigger	R128	Response	119000
+476.02	0	right_foot_motor_execution	S 5	Stimulus	119005
+476.156	0	bcg_r_peak	R	Pulse Artifact	119039
+476.52	0	right_foot_motor_execution	S 5	Stimulus	119130
+476.932	0	bcg_r_peak	R	Pulse Artifact	119233
+477.02	0	right_foot_motor_execution	S 5	Stimulus	119255
+477.52	0	right_foot_motor_execution	S 5	Stimulus	119380
+477.708	0	bcg_r_peak	R	Pulse Artifact	119427
+478	0	fmri_volume_trigger	R128	Response	119500
+478.492	0	bcg_r_peak	R	Pulse Artifact	119623
+479.276	0	bcg_r_peak	R	Pulse Artifact	119819
+480	0	fmri_volume_trigger	R128	Response	120000
+480.02	0	right_foot_motor_execution	S 5	Stimulus	120005
+480.064	0	bcg_r_peak	R	Pulse Artifact	120016
+480.52	0	right_foot_motor_execution	S 5	Stimulus	120130
+480.892	0	bcg_r_peak	R	Pulse Artifact	120223
+481.02	0	right_foot_motor_execution	S 5	Stimulus	120255
+481.52	0	right_foot_motor_execution	S 5	Stimulus	120380
+481.744	0	bcg_r_peak	R	Pulse Artifact	120436
+482	0	fmri_volume_trigger	R128	Response	120500
+482.02	0	right_foot_motor_execution	S 5	Stimulus	120505
+482.52	0	right_foot_motor_execution	S 5	Stimulus	120630
+482.584	0	bcg_r_peak	R	Pulse Artifact	120646
+483.392	0	bcg_r_peak	R	Pulse Artifact	120848
+484	0	fmri_volume_trigger	R128	Response	121000
+484.196	0	bcg_r_peak	R	Pulse Artifact	121049
+485.024	0	bcg_r_peak	R	Pulse Artifact	121256
+485.864	0	bcg_r_peak	R	Pulse Artifact	121466
+486	0	fmri_volume_trigger	R128	Response	121500
+486.696	0	bcg_r_peak	R	Pulse Artifact	121674
+487.516	0	bcg_r_peak	R	Pulse Artifact	121879
+488	0	fmri_volume_trigger	R128	Response	122000
+488.36	0	bcg_r_peak	R	Pulse Artifact	122090
+489.2	0	bcg_r_peak	R	Pulse Artifact	122300
+490	0	fmri_volume_trigger	R128	Response	122500
+490.036	0	bcg_r_peak	R	Pulse Artifact	122509
+490.856	0	bcg_r_peak	R	Pulse Artifact	122714
+491.672	0	bcg_r_peak	R	Pulse Artifact	122918
+492	0	fmri_volume_trigger	R128	Response	123000
+492.508	0	bcg_r_peak	R	Pulse Artifact	123127
+493.368	0	bcg_r_peak	R	Pulse Artifact	123342
+494	0	fmri_volume_trigger	R128	Response	123500
+494.232	0	bcg_r_peak	R	Pulse Artifact	123558
+495.068	0	bcg_r_peak	R	Pulse Artifact	123767
+495.872	0	bcg_r_peak	R	Pulse Artifact	123968
+496	0	fmri_volume_trigger	R128	Response	124000
+496.704	0	bcg_r_peak	R	Pulse Artifact	124176
+497.556	0	bcg_r_peak	R	Pulse Artifact	124389
+498	0	fmri_volume_trigger	R128	Response	124500
+498.396	0	bcg_r_peak	R	Pulse Artifact	124599
+499.112	0	instruction_motor_imagery	S 48	Stimulus	124778
+499.22	0	bcg_r_peak	R	Pulse Artifact	124805
+500	0	fmri_volume_trigger	R128	Response	125000
+500.028	0	bcg_r_peak	R	Pulse Artifact	125007
+500.84	0	bcg_r_peak	R	Pulse Artifact	125210
+501.7	0	bcg_r_peak	R	Pulse Artifact	125425
+502	0	fmri_volume_trigger	R128	Response	125500
+502.604	0	bcg_r_peak	R	Pulse Artifact	125651
+503.02	0	right_foot_motor_imagery	S 6	Stimulus	125755
+503.52	0	right_foot_motor_imagery	S 6	Stimulus	125880
+503.524	0	bcg_r_peak	R	Pulse Artifact	125881
+504	0	fmri_volume_trigger	R128	Response	126000
+504.02	0	right_foot_motor_imagery	S 6	Stimulus	126005
+504.428	0	bcg_r_peak	R	Pulse Artifact	126107
+504.52	0	right_foot_motor_imagery	S 6	Stimulus	126130
+505.02	0	right_foot_motor_imagery	S 6	Stimulus	126255
+505.308	0	bcg_r_peak	R	Pulse Artifact	126327
+505.52	0	right_foot_motor_imagery	S 6	Stimulus	126380
+506	0	fmri_volume_trigger	R128	Response	126500
+506.192	0	bcg_r_peak	R	Pulse Artifact	126548
+507.06	0	bcg_r_peak	R	Pulse Artifact	126765
+507.916	0	bcg_r_peak	R	Pulse Artifact	126979
+508	0	fmri_volume_trigger	R128	Response	127000
+508.02	0	right_foot_motor_imagery	S 6	Stimulus	127005
+508.52	0	right_foot_motor_imagery	S 6	Stimulus	127130
+508.76	0	bcg_r_peak	R	Pulse Artifact	127190
+509.02	0	right_foot_motor_imagery	S 6	Stimulus	127255
+509.52	0	right_foot_motor_imagery	S 6	Stimulus	127380
+509.632	0	bcg_r_peak	R	Pulse Artifact	127408
+510	0	fmri_volume_trigger	R128	Response	127500
+510.02	0	right_foot_motor_imagery	S 6	Stimulus	127505
+510.52	0	right_foot_motor_imagery	S 6	Stimulus	127630
+510.528	0	bcg_r_peak	R	Pulse Artifact	127632
+511.412	0	bcg_r_peak	R	Pulse Artifact	127853
+512	0	fmri_volume_trigger	R128	Response	128000
+512.272	0	bcg_r_peak	R	Pulse Artifact	128068
+513.02	0	right_foot_motor_imagery	S 6	Stimulus	128255
+513.112	0	bcg_r_peak	R	Pulse Artifact	128278
+513.52	0	right_foot_motor_imagery	S 6	Stimulus	128380
+513.976	0	bcg_r_peak	R	Pulse Artifact	128494
+514	0	fmri_volume_trigger	R128	Response	128500
+514.02	0	right_foot_motor_imagery	S 6	Stimulus	128505
+514.52	0	right_foot_motor_imagery	S 6	Stimulus	128630
+514.856	0	bcg_r_peak	R	Pulse Artifact	128714
+515.02	0	right_foot_motor_imagery	S 6	Stimulus	128755
+515.52	0	right_foot_motor_imagery	S 6	Stimulus	128880
+515.764	0	bcg_r_peak	R	Pulse Artifact	128941
+516	0	fmri_volume_trigger	R128	Response	129000
+516.648	0	bcg_r_peak	R	Pulse Artifact	129162
+517.5	0	bcg_r_peak	R	Pulse Artifact	129375
+518	0	fmri_volume_trigger	R128	Response	129500
+518.02	0	right_foot_motor_imagery	S 6	Stimulus	129505
+518.336	0	bcg_r_peak	R	Pulse Artifact	129584
+518.52	0	right_foot_motor_imagery	S 6	Stimulus	129630
+519.02	0	right_foot_motor_imagery	S 6	Stimulus	129755
+519.192	0	bcg_r_peak	R	Pulse Artifact	129798
+519.52	0	right_foot_motor_imagery	S 6	Stimulus	129880
+520	0	fmri_volume_trigger	R128	Response	130000
+520.02	0	right_foot_motor_imagery	S 6	Stimulus	130005
+520.064	0	bcg_r_peak	R	Pulse Artifact	130016
+520.52	0	right_foot_motor_imagery	S 6	Stimulus	130130
+520.924	0	bcg_r_peak	R	Pulse Artifact	130231
+521.76	0	bcg_r_peak	R	Pulse Artifact	130440
+522	0	fmri_volume_trigger	R128	Response	130500
+522.6	0	bcg_r_peak	R	Pulse Artifact	130650
+523.436	0	bcg_r_peak	R	Pulse Artifact	130859
+524	0	fmri_volume_trigger	R128	Response	131000
+524.276	0	bcg_r_peak	R	Pulse Artifact	131069
+525.1	0	bcg_r_peak	R	Pulse Artifact	131275
+525.94	0	bcg_r_peak	R	Pulse Artifact	131485
+526	0	fmri_volume_trigger	R128	Response	131500
+526.808	0	bcg_r_peak	R	Pulse Artifact	131702
+527.676	0	bcg_r_peak	R	Pulse Artifact	131919
+528	0	fmri_volume_trigger	R128	Response	132000
+528.508	0	bcg_r_peak	R	Pulse Artifact	132127
+529.34	0	bcg_r_peak	R	Pulse Artifact	132335
+530	0	fmri_volume_trigger	R128	Response	132500
+530.18	0	bcg_r_peak	R	Pulse Artifact	132545
+531.032	0	bcg_r_peak	R	Pulse Artifact	132758
+531.868	0	bcg_r_peak	R	Pulse Artifact	132967
+532	0	fmri_volume_trigger	R128	Response	133000
+532.696	0	bcg_r_peak	R	Pulse Artifact	133174
+533.544	0	bcg_r_peak	R	Pulse Artifact	133386
+534	0	fmri_volume_trigger	R128	Response	133500
+534.396	0	bcg_r_peak	R	Pulse Artifact	133599
+535.224	0	bcg_r_peak	R	Pulse Artifact	133806
+536	0	fmri_volume_trigger	R128	Response	134000
+536.036	0	bcg_r_peak	R	Pulse Artifact	134009
+536.852	0	bcg_r_peak	R	Pulse Artifact	134213
+537.1	0	instruction_motor_execution	S 32	Stimulus	134275
+537.692	0	bcg_r_peak	R	Pulse Artifact	134423
+538	0	fmri_volume_trigger	R128	Response	134500
+538.544	0	bcg_r_peak	R	Pulse Artifact	134636
+539.376	0	bcg_r_peak	R	Pulse Artifact	134844
+540	0	fmri_volume_trigger	R128	Response	135000
+540.196	0	bcg_r_peak	R	Pulse Artifact	135049
+541.02	0	right_hand_motor_execution	S 1	Stimulus	135255
+541.028	0	bcg_r_peak	R	Pulse Artifact	135257
+541.52	0	right_hand_motor_execution	S 1	Stimulus	135380
+541.86	0	bcg_r_peak	R	Pulse Artifact	135465
+542	0	fmri_volume_trigger	R128	Response	135500
+542.02	0	right_hand_motor_execution	S 1	Stimulus	135505
+542.52	0	right_hand_motor_execution	S 1	Stimulus	135630
+542.628	0	bcg_r_peak	R	Pulse Artifact	135657
+543.02	0	right_hand_motor_execution	S 1	Stimulus	135755
+543.436	0	bcg_r_peak	R	Pulse Artifact	135859
+543.52	0	right_hand_motor_execution	S 1	Stimulus	135880
+544	0	fmri_volume_trigger	R128	Response	136000
+544.208	0	bcg_r_peak	R	Pulse Artifact	136052
+544.98	0	bcg_r_peak	R	Pulse Artifact	136245
+545.752	0	bcg_r_peak	R	Pulse Artifact	136438
+546	0	fmri_volume_trigger	R128	Response	136500
+546.02	0	right_hand_motor_execution	S 1	Stimulus	136505
+546.516	0	bcg_r_peak	R	Pulse Artifact	136629
+546.52	0	right_hand_motor_execution	S 1	Stimulus	136630
+547.02	0	right_hand_motor_execution	S 1	Stimulus	136755
+547.292	0	bcg_r_peak	R	Pulse Artifact	136823
+547.52	0	right_hand_motor_execution	S 1	Stimulus	136880
+548	0	fmri_volume_trigger	R128	Response	137000
+548.02	0	right_hand_motor_execution	S 1	Stimulus	137005
+548.064	0	bcg_r_peak	R	Pulse Artifact	137016
+548.52	0	right_hand_motor_execution	S 1	Stimulus	137130
+548.832	0	bcg_r_peak	R	Pulse Artifact	137208
+549.576	0	bcg_r_peak	R	Pulse Artifact	137394
+550	0	fmri_volume_trigger	R128	Response	137500
+550.304	0	bcg_r_peak	R	Pulse Artifact	137576
+551.008	0	bcg_r_peak	R	Pulse Artifact	137752
+551.02	0	right_hand_motor_execution	S 1	Stimulus	137755
+551.52	0	right_hand_motor_execution	S 1	Stimulus	137880
+551.76	0	bcg_r_peak	R	Pulse Artifact	137940
+552	0	fmri_volume_trigger	R128	Response	138000
+552.02	0	right_hand_motor_execution	S 1	Stimulus	138005
+552.448	0	bcg_r_peak	R	Pulse Artifact	138112
+552.52	0	right_hand_motor_execution	S 1	Stimulus	138130
+553.02	0	right_hand_motor_execution	S 1	Stimulus	138255
+553.192	0	bcg_r_peak	R	Pulse Artifact	138298
+553.52	0	right_hand_motor_execution	S 1	Stimulus	138380
+553.98	0	bcg_r_peak	R	Pulse Artifact	138495
+554	0	fmri_volume_trigger	R128	Response	138500
+554.78	0	bcg_r_peak	R	Pulse Artifact	138695
+555.576	0	bcg_r_peak	R	Pulse Artifact	138894
+556	0	fmri_volume_trigger	R128	Response	139000
+556.02	0	right_hand_motor_execution	S 1	Stimulus	139005
+556.372	0	bcg_r_peak	R	Pulse Artifact	139093
+556.52	0	right_hand_motor_execution	S 1	Stimulus	139130
+557.02	0	right_hand_motor_execution	S 1	Stimulus	139255
+557.188	0	bcg_r_peak	R	Pulse Artifact	139297
+557.52	0	right_hand_motor_execution	S 1	Stimulus	139380
+557.992	0	bcg_r_peak	R	Pulse Artifact	139498
+558	0	fmri_volume_trigger	R128	Response	139500
+558.02	0	right_hand_motor_execution	S 1	Stimulus	139505
+558.52	0	right_hand_motor_execution	S 1	Stimulus	139630
+558.772	0	bcg_r_peak	R	Pulse Artifact	139693
+559.54	0	bcg_r_peak	R	Pulse Artifact	139885
+560	0	fmri_volume_trigger	R128	Response	140000
+560.32	0	bcg_r_peak	R	Pulse Artifact	140080
+561.112	0	bcg_r_peak	R	Pulse Artifact	140278
+561.912	0	bcg_r_peak	R	Pulse Artifact	140478
+562	0	fmri_volume_trigger	R128	Response	140500
+562.692	0	bcg_r_peak	R	Pulse Artifact	140673
+563.5	0	bcg_r_peak	R	Pulse Artifact	140875
+564	0	fmri_volume_trigger	R128	Response	141000
+564.332	0	bcg_r_peak	R	Pulse Artifact	141083
+565.18	0	bcg_r_peak	R	Pulse Artifact	141295
+566	0	fmri_volume_trigger	R128	Response	141500
+566.02	0	bcg_r_peak	R	Pulse Artifact	141505
+566.844	0	bcg_r_peak	R	Pulse Artifact	141711
+567.68	0	bcg_r_peak	R	Pulse Artifact	141920
+568	0	fmri_volume_trigger	R128	Response	142000
+568.52	0	bcg_r_peak	R	Pulse Artifact	142130
+569.364	0	bcg_r_peak	R	Pulse Artifact	142341
+570	0	fmri_volume_trigger	R128	Response	142500
+570.2	0	bcg_r_peak	R	Pulse Artifact	142550
+571.02	0	bcg_r_peak	R	Pulse Artifact	142755
+571.856	0	bcg_r_peak	R	Pulse Artifact	142964
+572	0	fmri_volume_trigger	R128	Response	143000
+572.724	0	bcg_r_peak	R	Pulse Artifact	143181
+573.6	0	bcg_r_peak	R	Pulse Artifact	143400
+574	0	fmri_volume_trigger	R128	Response	143500
+574.468	0	bcg_r_peak	R	Pulse Artifact	143617
+575.108	0	instruction_motor_imagery	S 48	Stimulus	143777
+575.312	0	bcg_r_peak	R	Pulse Artifact	143828
+576	0	fmri_volume_trigger	R128	Response	144000
+576.164	0	bcg_r_peak	R	Pulse Artifact	144041
+577.02	0	bcg_r_peak	R	Pulse Artifact	144255
+577.904	0	bcg_r_peak	R	Pulse Artifact	144476
+578	0	fmri_volume_trigger	R128	Response	144500
+578.772	0	bcg_r_peak	R	Pulse Artifact	144693
+579.02	0	right_hand_motor_imagery	S 2	Stimulus	144755
+579.52	0	right_hand_motor_imagery	S 2	Stimulus	144880
+579.636	0	bcg_r_peak	R	Pulse Artifact	144909
+580	0	fmri_volume_trigger	R128	Response	145000
+580.02	0	right_hand_motor_imagery	S 2	Stimulus	145005
+580.516	0	bcg_r_peak	R	Pulse Artifact	145129
+580.52	0	right_hand_motor_imagery	S 2	Stimulus	145130
+581.02	0	right_hand_motor_imagery	S 2	Stimulus	145255
+581.42	0	bcg_r_peak	R	Pulse Artifact	145355
+581.52	0	right_hand_motor_imagery	S 2	Stimulus	145380
+582	0	fmri_volume_trigger	R128	Response	145500
+582.32	0	bcg_r_peak	R	Pulse Artifact	145580
+583.188	0	bcg_r_peak	R	Pulse Artifact	145797
+584	0	fmri_volume_trigger	R128	Response	146000
+584.02	0	right_hand_motor_imagery	S 2	Stimulus	146005
+584.044	0	bcg_r_peak	R	Pulse Artifact	146011
+584.52	0	right_hand_motor_imagery	S 2	Stimulus	146130
+584.916	0	bcg_r_peak	R	Pulse Artifact	146229
+585.02	0	right_hand_motor_imagery	S 2	Stimulus	146255
+585.52	0	right_hand_motor_imagery	S 2	Stimulus	146380
+585.788	0	bcg_r_peak	R	Pulse Artifact	146447
+586	0	fmri_volume_trigger	R128	Response	146500
+586.02	0	right_hand_motor_imagery	S 2	Stimulus	146505
+586.52	0	right_hand_motor_imagery	S 2	Stimulus	146630
+586.648	0	bcg_r_peak	R	Pulse Artifact	146662
+587.488	0	bcg_r_peak	R	Pulse Artifact	146872
+588	0	fmri_volume_trigger	R128	Response	147000
+588.344	0	bcg_r_peak	R	Pulse Artifact	147086
+589.02	0	right_hand_motor_imagery	S 2	Stimulus	147255
+589.228	0	bcg_r_peak	R	Pulse Artifact	147307
+589.52	0	right_hand_motor_imagery	S 2	Stimulus	147380
+590	0	fmri_volume_trigger	R128	Response	147500
+590.02	0	right_hand_motor_imagery	S 2	Stimulus	147505
+590.12	0	bcg_r_peak	R	Pulse Artifact	147530
+590.52	0	right_hand_motor_imagery	S 2	Stimulus	147630
+591.008	0	bcg_r_peak	R	Pulse Artifact	147752
+591.02	0	right_hand_motor_imagery	S 2	Stimulus	147755
+591.52	0	right_hand_motor_imagery	S 2	Stimulus	147880
+591.892	0	bcg_r_peak	R	Pulse Artifact	147973
+592	0	fmri_volume_trigger	R128	Response	148000
+592.788	0	bcg_r_peak	R	Pulse Artifact	148197
+593.684	0	bcg_r_peak	R	Pulse Artifact	148421
+594	0	fmri_volume_trigger	R128	Response	148500
+594.02	0	right_hand_motor_imagery	S 2	Stimulus	148505
+594.52	0	right_hand_motor_imagery	S 2	Stimulus	148630
+594.544	0	bcg_r_peak	R	Pulse Artifact	148636
+595.02	0	right_hand_motor_imagery	S 2	Stimulus	148755
+595.412	0	bcg_r_peak	R	Pulse Artifact	148853
+595.52	0	right_hand_motor_imagery	S 2	Stimulus	148880
+596	0	fmri_volume_trigger	R128	Response	149000
+596.02	0	right_hand_motor_imagery	S 2	Stimulus	149005
+596.284	0	bcg_r_peak	R	Pulse Artifact	149071
+596.52	0	right_hand_motor_imagery	S 2	Stimulus	149130
+597.16	0	bcg_r_peak	R	Pulse Artifact	149290
+598	0	fmri_volume_trigger	R128	Response	149500
+598.008	0	bcg_r_peak	R	Pulse Artifact	149502
+598.848	0	bcg_r_peak	R	Pulse Artifact	149712
+599.704	0	bcg_r_peak	R	Pulse Artifact	149926
+600	0	fmri_volume_trigger	R128	Response	150000
+600.576	0	bcg_r_peak	R	Pulse Artifact	150144
+601.436	0	bcg_r_peak	R	Pulse Artifact	150359
+602	0	fmri_volume_trigger	R128	Response	150500
+602.28	0	bcg_r_peak	R	Pulse Artifact	150570
+603.148	0	bcg_r_peak	R	Pulse Artifact	150787
+604	0	fmri_volume_trigger	R128	Response	151000
+604.016	0	bcg_r_peak	R	Pulse Artifact	151004
+604.864	0	bcg_r_peak	R	Pulse Artifact	151216
+605.692	0	bcg_r_peak	R	Pulse Artifact	151423
+606	0	fmri_volume_trigger	R128	Response	151500
+606.548	0	bcg_r_peak	R	Pulse Artifact	151637
+607.412	0	bcg_r_peak	R	Pulse Artifact	151853
+608	0	fmri_volume_trigger	R128	Response	152000
+608.256	0	bcg_r_peak	R	Pulse Artifact	152064
+609.08	0	bcg_r_peak	R	Pulse Artifact	152270
+609.864	0	bcg_r_peak	R	Pulse Artifact	152466
+610	0	fmri_volume_trigger	R128	Response	152500
+610.628	0	bcg_r_peak	R	Pulse Artifact	152657
+611.432	0	bcg_r_peak	R	Pulse Artifact	152858
+612	0	fmri_volume_trigger	R128	Response	153000
+612.324	0	bcg_r_peak	R	Pulse Artifact	153081
+613.096	0	instruction_motor_execution	S 32	Stimulus	153274
+613.28	0	bcg_r_peak	R	Pulse Artifact	153320
+614	0	fmri_volume_trigger	R128	Response	153500
+614.228	0	bcg_r_peak	R	Pulse Artifact	153557
+615.152	0	bcg_r_peak	R	Pulse Artifact	153788
+616	0	fmri_volume_trigger	R128	Response	154000
+616.052	0	bcg_r_peak	R	Pulse Artifact	154013
+616.916	0	bcg_r_peak	R	Pulse Artifact	154229
+617.02	0	left_hand_motor_execution	S 3	Stimulus	154255
+617.52	0	left_hand_motor_execution	S 3	Stimulus	154380
+617.744	0	bcg_r_peak	R	Pulse Artifact	154436
+618	0	fmri_volume_trigger	R128	Response	154500
+618.02	0	left_hand_motor_execution	S 3	Stimulus	154505
+618.492	0	bcg_r_peak	R	Pulse Artifact	154623
+618.52	0	left_hand_motor_execution	S 3	Stimulus	154630
+619.02	0	left_hand_motor_execution	S 3	Stimulus	154755
+619.22	0	bcg_r_peak	R	Pulse Artifact	154805
+619.52	0	left_hand_motor_execution	S 3	Stimulus	154880
+619.96	0	bcg_r_peak	R	Pulse Artifact	154990
+620	0	fmri_volume_trigger	R128	Response	155000
+620.696	0	bcg_r_peak	R	Pulse Artifact	155174
+621.484	0	bcg_r_peak	R	Pulse Artifact	155371
+622	0	fmri_volume_trigger	R128	Response	155500
+622.02	0	left_hand_motor_execution	S 3	Stimulus	155505
+622.284	0	bcg_r_peak	R	Pulse Artifact	155571
+622.52	0	left_hand_motor_execution	S 3	Stimulus	155630
+623.02	0	left_hand_motor_execution	S 3	Stimulus	155755
+623.124	0	bcg_r_peak	R	Pulse Artifact	155781
+623.52	0	left_hand_motor_execution	S 3	Stimulus	155880
+623.968	0	bcg_r_peak	R	Pulse Artifact	155992
+624	0	fmri_volume_trigger	R128	Response	156000
+624.02	0	left_hand_motor_execution	S 3	Stimulus	156005
+624.52	0	left_hand_motor_execution	S 3	Stimulus	156130
+624.828	0	bcg_r_peak	R	Pulse Artifact	156207
+625.672	0	bcg_r_peak	R	Pulse Artifact	156418
+626	0	fmri_volume_trigger	R128	Response	156500
+626.492	0	bcg_r_peak	R	Pulse Artifact	156623
+627.02	0	left_hand_motor_execution	S 3	Stimulus	156755
+627.332	0	bcg_r_peak	R	Pulse Artifact	156833
+627.52	0	left_hand_motor_execution	S 3	Stimulus	156880
+628	0	fmri_volume_trigger	R128	Response	157000
+628.02	0	left_hand_motor_execution	S 3	Stimulus	157005
+628.116	0	bcg_r_peak	R	Pulse Artifact	157029
+628.52	0	left_hand_motor_execution	S 3	Stimulus	157130
+628.936	0	bcg_r_peak	R	Pulse Artifact	157234
+629.02	0	left_hand_motor_execution	S 3	Stimulus	157255
+629.52	0	left_hand_motor_execution	S 3	Stimulus	157380
+629.736	0	bcg_r_peak	R	Pulse Artifact	157434
+630	0	fmri_volume_trigger	R128	Response	157500
+630.528	0	bcg_r_peak	R	Pulse Artifact	157632
+631.32	0	bcg_r_peak	R	Pulse Artifact	157830
+632	0	fmri_volume_trigger	R128	Response	158000
+632.02	0	left_hand_motor_execution	S 3	Stimulus	158005
+632.124	0	bcg_r_peak	R	Pulse Artifact	158031
+632.52	0	left_hand_motor_execution	S 3	Stimulus	158130
+632.94	0	bcg_r_peak	R	Pulse Artifact	158235
+633.02	0	left_hand_motor_execution	S 3	Stimulus	158255
+633.52	0	left_hand_motor_execution	S 3	Stimulus	158380
+633.76	0	bcg_r_peak	R	Pulse Artifact	158440
+634	0	fmri_volume_trigger	R128	Response	158500
+634.02	0	left_hand_motor_execution	S 3	Stimulus	158505
+634.52	0	left_hand_motor_execution	S 3	Stimulus	158630
+634.576	0	bcg_r_peak	R	Pulse Artifact	158644
+635.404	0	bcg_r_peak	R	Pulse Artifact	158851
+636	0	fmri_volume_trigger	R128	Response	159000
+636.244	0	bcg_r_peak	R	Pulse Artifact	159061
+637.088	0	bcg_r_peak	R	Pulse Artifact	159272
+637.928	0	bcg_r_peak	R	Pulse Artifact	159482
+638	0	fmri_volume_trigger	R128	Response	159500
+638.78	0	bcg_r_peak	R	Pulse Artifact	159695
+639.636	0	bcg_r_peak	R	Pulse Artifact	159909
+640	0	fmri_volume_trigger	R128	Response	160000
+640.48	0	bcg_r_peak	R	Pulse Artifact	160120
+641.304	0	bcg_r_peak	R	Pulse Artifact	160326
+642	0	fmri_volume_trigger	R128	Response	160500
+642.112	0	bcg_r_peak	R	Pulse Artifact	160528
+642.924	0	bcg_r_peak	R	Pulse Artifact	160731
+643.748	0	bcg_r_peak	R	Pulse Artifact	160937
+644	0	fmri_volume_trigger	R128	Response	161000
+644.596	0	bcg_r_peak	R	Pulse Artifact	161149
+645.42	0	bcg_r_peak	R	Pulse Artifact	161355
+646	0	fmri_volume_trigger	R128	Response	161500
+646.252	0	bcg_r_peak	R	Pulse Artifact	161563
+647.12	0	bcg_r_peak	R	Pulse Artifact	161780
+648	0	fmri_volume_trigger	R128	Response	162000
+648.012	0	bcg_r_peak	R	Pulse Artifact	162003
+648.888	0	bcg_r_peak	R	Pulse Artifact	162222
+649.748	0	bcg_r_peak	R	Pulse Artifact	162437
+650	0	fmri_volume_trigger	R128	Response	162500
+650.588	0	bcg_r_peak	R	Pulse Artifact	162647
+651.108	0	instruction_motor_imagery	S 48	Stimulus	162777
+651.456	0	bcg_r_peak	R	Pulse Artifact	162864
+652	0	fmri_volume_trigger	R128	Response	163000
+652.332	0	bcg_r_peak	R	Pulse Artifact	163083
+653.184	0	bcg_r_peak	R	Pulse Artifact	163296
+654	0	fmri_volume_trigger	R128	Response	163500
+654.004	0	bcg_r_peak	R	Pulse Artifact	163501
+654.828	0	bcg_r_peak	R	Pulse Artifact	163707
+655.02	0	left_hand_motor_imagery	S 4	Stimulus	163755
+655.52	0	left_hand_motor_imagery	S 4	Stimulus	163880
+655.672	0	bcg_r_peak	R	Pulse Artifact	163918
+656	0	fmri_volume_trigger	R128	Response	164000
+656.02	0	left_hand_motor_imagery	S 4	Stimulus	164005
+656.512	0	bcg_r_peak	R	Pulse Artifact	164128
+656.52	0	left_hand_motor_imagery	S 4	Stimulus	164130
+657.02	0	left_hand_motor_imagery	S 4	Stimulus	164255
+657.348	0	bcg_r_peak	R	Pulse Artifact	164337
+657.52	0	left_hand_motor_imagery	S 4	Stimulus	164380
+658	0	fmri_volume_trigger	R128	Response	164500
+658.18	0	bcg_r_peak	R	Pulse Artifact	164545
+659	0	bcg_r_peak	R	Pulse Artifact	164750
+659.828	0	bcg_r_peak	R	Pulse Artifact	164957
+660	0	fmri_volume_trigger	R128	Response	165000
+660.02	0	left_hand_motor_imagery	S 4	Stimulus	165005
+660.52	0	left_hand_motor_imagery	S 4	Stimulus	165130
+660.676	0	bcg_r_peak	R	Pulse Artifact	165169
+661.02	0	left_hand_motor_imagery	S 4	Stimulus	165255
+661.52	0	left_hand_motor_imagery	S 4	Stimulus	165380
+661.524	0	bcg_r_peak	R	Pulse Artifact	165381
+662	0	fmri_volume_trigger	R128	Response	165500
+662.02	0	left_hand_motor_imagery	S 4	Stimulus	165505
+662.36	0	bcg_r_peak	R	Pulse Artifact	165590
+662.52	0	left_hand_motor_imagery	S 4	Stimulus	165630
+663.176	0	bcg_r_peak	R	Pulse Artifact	165794
+664	0	fmri_volume_trigger	R128	Response	166000
+664.008	0	bcg_r_peak	R	Pulse Artifact	166002
+664.856	0	bcg_r_peak	R	Pulse Artifact	166214
+665.02	0	left_hand_motor_imagery	S 4	Stimulus	166255
+665.52	0	left_hand_motor_imagery	S 4	Stimulus	166380
+665.712	0	bcg_r_peak	R	Pulse Artifact	166428
+666	0	fmri_volume_trigger	R128	Response	166500
+666.02	0	left_hand_motor_imagery	S 4	Stimulus	166505
+666.52	0	left_hand_motor_imagery	S 4	Stimulus	166630
+666.56	0	bcg_r_peak	R	Pulse Artifact	166640
+667.02	0	left_hand_motor_imagery	S 4	Stimulus	166755
+667.412	0	bcg_r_peak	R	Pulse Artifact	166853
+667.52	0	left_hand_motor_imagery	S 4	Stimulus	166880
+668	0	fmri_volume_trigger	R128	Response	167000
+668.272	0	bcg_r_peak	R	Pulse Artifact	167068
+669.128	0	bcg_r_peak	R	Pulse Artifact	167282
+669.948	0	bcg_r_peak	R	Pulse Artifact	167487
+670	0	fmri_volume_trigger	R128	Response	167500
+670.02	0	left_hand_motor_imagery	S 4	Stimulus	167505
+670.52	0	left_hand_motor_imagery	S 4	Stimulus	167630
+670.712	0	bcg_r_peak	R	Pulse Artifact	167678
+671.02	0	left_hand_motor_imagery	S 4	Stimulus	167755
+671.444	0	bcg_r_peak	R	Pulse Artifact	167861
+671.52	0	left_hand_motor_imagery	S 4	Stimulus	167880
+672	0	fmri_volume_trigger	R128	Response	168000
+672.02	0	left_hand_motor_imagery	S 4	Stimulus	168005
+672.208	0	bcg_r_peak	R	Pulse Artifact	168052
+672.52	0	left_hand_motor_imagery	S 4	Stimulus	168130
+673.004	0	bcg_r_peak	R	Pulse Artifact	168251
+673.804	0	bcg_r_peak	R	Pulse Artifact	168451
+674	0	fmri_volume_trigger	R128	Response	168500
+674.604	0	bcg_r_peak	R	Pulse Artifact	168651
+675.44	0	bcg_r_peak	R	Pulse Artifact	168860
+676	0	fmri_volume_trigger	R128	Response	169000
+676.3	0	bcg_r_peak	R	Pulse Artifact	169075
+677.172	0	bcg_r_peak	R	Pulse Artifact	169293
+678	0	bcg_r_peak	R	Pulse Artifact	169500
+678	0	fmri_volume_trigger	R128	Response	169500
+678.82	0	bcg_r_peak	R	Pulse Artifact	169705
+679.636	0	bcg_r_peak	R	Pulse Artifact	169909
+680	0	fmri_volume_trigger	R128	Response	170000
+680.476	0	bcg_r_peak	R	Pulse Artifact	170119
+681.328	0	bcg_r_peak	R	Pulse Artifact	170332
+682	0	fmri_volume_trigger	R128	Response	170500
+682.148	0	bcg_r_peak	R	Pulse Artifact	170537
+682.964	0	bcg_r_peak	R	Pulse Artifact	170741
+683.784	0	bcg_r_peak	R	Pulse Artifact	170946
+684	0	fmri_volume_trigger	R128	Response	171000
+684.616	0	bcg_r_peak	R	Pulse Artifact	171154
+685.432	0	bcg_r_peak	R	Pulse Artifact	171358
+686	0	fmri_volume_trigger	R128	Response	171500
+686.228	0	bcg_r_peak	R	Pulse Artifact	171557
+687.028	0	bcg_r_peak	R	Pulse Artifact	171757
+687.868	0	bcg_r_peak	R	Pulse Artifact	171967
+688	0	fmri_volume_trigger	R128	Response	172000
+688.724	0	bcg_r_peak	R	Pulse Artifact	172181
+689.104	0	instruction_motor_execution	S 32	Stimulus	172276
+689.552	0	bcg_r_peak	R	Pulse Artifact	172388
+690	0	fmri_volume_trigger	R128	Response	172500
+690.368	0	bcg_r_peak	R	Pulse Artifact	172592
+691.18	0	bcg_r_peak	R	Pulse Artifact	172795
+692	0	fmri_volume_trigger	R128	Response	173000
+692.012	0	bcg_r_peak	R	Pulse Artifact	173003
+692.86	0	bcg_r_peak	R	Pulse Artifact	173215
+693.02	0	left_hand_motor_execution	S 3	Stimulus	173255
+693.52	0	left_hand_motor_execution	S 3	Stimulus	173380
+693.7	0	bcg_r_peak	R	Pulse Artifact	173425
+694	0	fmri_volume_trigger	R128	Response	173500
+694.02	0	left_hand_motor_execution	S 3	Stimulus	173505
+694.52	0	left_hand_motor_execution	S 3	Stimulus	173630
+694.528	0	bcg_r_peak	R	Pulse Artifact	173632
+695.02	0	left_hand_motor_execution	S 3	Stimulus	173755
+695.356	0	bcg_r_peak	R	Pulse Artifact	173839
+695.516	0	left_hand_motor_execution	S 3	Stimulus	173879
+696	0	fmri_volume_trigger	R128	Response	174000
+696.208	0	bcg_r_peak	R	Pulse Artifact	174052
+697.04	0	bcg_r_peak	R	Pulse Artifact	174260
+697.844	0	bcg_r_peak	R	Pulse Artifact	174461
+698	0	fmri_volume_trigger	R128	Response	174500
+698.02	0	left_hand_motor_execution	S 3	Stimulus	174505
+698.52	0	left_hand_motor_execution	S 3	Stimulus	174630
+698.656	0	bcg_r_peak	R	Pulse Artifact	174664
+699.02	0	left_hand_motor_execution	S 3	Stimulus	174755
+699.492	0	bcg_r_peak	R	Pulse Artifact	174873
+699.52	0	left_hand_motor_execution	S 3	Stimulus	174880
+700	0	fmri_volume_trigger	R128	Response	175000
+700.02	0	left_hand_motor_execution	S 3	Stimulus	175005
+700.34	0	bcg_r_peak	R	Pulse Artifact	175085
+700.52	0	left_hand_motor_execution	S 3	Stimulus	175130
+701.184	0	bcg_r_peak	R	Pulse Artifact	175296
+702	0	fmri_volume_trigger	R128	Response	175500
+702.004	0	bcg_r_peak	R	Pulse Artifact	175501
+702.828	0	bcg_r_peak	R	Pulse Artifact	175707
+703.02	0	left_hand_motor_execution	S 3	Stimulus	175755
+703.52	0	left_hand_motor_execution	S 3	Stimulus	175880
+703.664	0	bcg_r_peak	R	Pulse Artifact	175916
+704	0	fmri_volume_trigger	R128	Response	176000
+704.02	0	left_hand_motor_execution	S 3	Stimulus	176005
+704.52	0	left_hand_motor_execution	S 3	Stimulus	176130
+704.524	0	bcg_r_peak	R	Pulse Artifact	176131
+705.02	0	left_hand_motor_execution	S 3	Stimulus	176255
+705.348	0	bcg_r_peak	R	Pulse Artifact	176337
+705.52	0	left_hand_motor_execution	S 3	Stimulus	176380
+706	0	fmri_volume_trigger	R128	Response	176500
+706.18	0	bcg_r_peak	R	Pulse Artifact	176545
+707	0	bcg_r_peak	R	Pulse Artifact	176750
+707.816	0	bcg_r_peak	R	Pulse Artifact	176954
+708	0	fmri_volume_trigger	R128	Response	177000
+708.02	0	left_hand_motor_execution	S 3	Stimulus	177005
+708.52	0	left_hand_motor_execution	S 3	Stimulus	177130
+708.644	0	bcg_r_peak	R	Pulse Artifact	177161
+709.02	0	left_hand_motor_execution	S 3	Stimulus	177255
+709.46	0	bcg_r_peak	R	Pulse Artifact	177365
+709.52	0	left_hand_motor_execution	S 3	Stimulus	177380
+710	0	fmri_volume_trigger	R128	Response	177500
+710.02	0	left_hand_motor_execution	S 3	Stimulus	177505
+710.276	0	bcg_r_peak	R	Pulse Artifact	177569
+710.52	0	left_hand_motor_execution	S 3	Stimulus	177630
+711.1	0	bcg_r_peak	R	Pulse Artifact	177775
+711.936	0	bcg_r_peak	R	Pulse Artifact	177984
+712	0	fmri_volume_trigger	R128	Response	178000
+712.756	0	bcg_r_peak	R	Pulse Artifact	178189
+713.564	0	bcg_r_peak	R	Pulse Artifact	178391
+714	0	fmri_volume_trigger	R128	Response	178500
+714.396	0	bcg_r_peak	R	Pulse Artifact	178599
+715.236	0	bcg_r_peak	R	Pulse Artifact	178809
+716	0	fmri_volume_trigger	R128	Response	179000
+716.032	0	bcg_r_peak	R	Pulse Artifact	179008
+716.768	0	bcg_r_peak	R	Pulse Artifact	179192
+717.5	0	bcg_r_peak	R	Pulse Artifact	179375
+718	0	fmri_volume_trigger	R128	Response	179500
+718.244	0	bcg_r_peak	R	Pulse Artifact	179561
+719.032	0	bcg_r_peak	R	Pulse Artifact	179758
+719.864	0	bcg_r_peak	R	Pulse Artifact	179966
+720	0	fmri_volume_trigger	R128	Response	180000
+720.704	0	bcg_r_peak	R	Pulse Artifact	180176
+721.532	0	bcg_r_peak	R	Pulse Artifact	180383
+722	0	fmri_volume_trigger	R128	Response	180500
+722.352	0	bcg_r_peak	R	Pulse Artifact	180588
+723.176	0	bcg_r_peak	R	Pulse Artifact	180794
+724	0	fmri_volume_trigger	R128	Response	181000
+724.032	0	bcg_r_peak	R	Pulse Artifact	181008
+724.888	0	bcg_r_peak	R	Pulse Artifact	181222
+725.712	0	bcg_r_peak	R	Pulse Artifact	181428
+726	0	fmri_volume_trigger	R128	Response	181500
+726.5	0	bcg_r_peak	R	Pulse Artifact	181625
+727.104	0	instruction_motor_imagery	S 48	Stimulus	181776
+727.288	0	bcg_r_peak	R	Pulse Artifact	181822
+728	0	fmri_volume_trigger	R128	Response	182000
+728.104	0	bcg_r_peak	R	Pulse Artifact	182026
+728.936	0	bcg_r_peak	R	Pulse Artifact	182234
+729.748	0	bcg_r_peak	R	Pulse Artifact	182437
+730	0	fmri_volume_trigger	R128	Response	182500
+730.544	0	bcg_r_peak	R	Pulse Artifact	182636
+731.02	0	left_hand_motor_imagery	S 4	Stimulus	182755
+731.364	0	bcg_r_peak	R	Pulse Artifact	182841
+731.52	0	left_hand_motor_imagery	S 4	Stimulus	182880
+732	0	fmri_volume_trigger	R128	Response	183000
+732.02	0	left_hand_motor_imagery	S 4	Stimulus	183005
+732.232	0	bcg_r_peak	R	Pulse Artifact	183058
+732.52	0	left_hand_motor_imagery	S 4	Stimulus	183130
+733.02	0	left_hand_motor_imagery	S 4	Stimulus	183255
+733.12	0	bcg_r_peak	R	Pulse Artifact	183280
+733.516	0	left_hand_motor_imagery	S 4	Stimulus	183379
+734	0	fmri_volume_trigger	R128	Response	183500
+734.02	0	bcg_r_peak	R	Pulse Artifact	183505
+734.908	0	bcg_r_peak	R	Pulse Artifact	183727
+735.764	0	bcg_r_peak	R	Pulse Artifact	183941
+736	0	fmri_volume_trigger	R128	Response	184000
+736.02	0	left_hand_motor_imagery	S 4	Stimulus	184005
+736.52	0	left_hand_motor_imagery	S 4	Stimulus	184130
+736.584	0	bcg_r_peak	R	Pulse Artifact	184146
+737.02	0	left_hand_motor_imagery	S 4	Stimulus	184255
+737.424	0	bcg_r_peak	R	Pulse Artifact	184356
+737.516	0	left_hand_motor_imagery	S 4	Stimulus	184379
+738	0	fmri_volume_trigger	R128	Response	184500
+738.02	0	left_hand_motor_imagery	S 4	Stimulus	184505
+738.272	0	bcg_r_peak	R	Pulse Artifact	184568
+738.516	0	left_hand_motor_imagery	S 4	Stimulus	184629
+739.112	0	bcg_r_peak	R	Pulse Artifact	184778
+739.944	0	bcg_r_peak	R	Pulse Artifact	184986
+740	0	fmri_volume_trigger	R128	Response	185000
+740.764	0	bcg_r_peak	R	Pulse Artifact	185191
+741.016	0	left_hand_motor_imagery	S 4	Stimulus	185254
+741.52	0	left_hand_motor_imagery	S 4	Stimulus	185380
+741.596	0	bcg_r_peak	R	Pulse Artifact	185399
+742	0	fmri_volume_trigger	R128	Response	185500
+742.02	0	left_hand_motor_imagery	S 4	Stimulus	185505
+742.444	0	bcg_r_peak	R	Pulse Artifact	185611
+742.52	0	left_hand_motor_imagery	S 4	Stimulus	185630
+743.02	0	left_hand_motor_imagery	S 4	Stimulus	185755
+743.272	0	bcg_r_peak	R	Pulse Artifact	185818
+743.516	0	left_hand_motor_imagery	S 4	Stimulus	185879
+744	0	fmri_volume_trigger	R128	Response	186000
+744.084	0	bcg_r_peak	R	Pulse Artifact	186021
+744.884	0	bcg_r_peak	R	Pulse Artifact	186221
+745.668	0	bcg_r_peak	R	Pulse Artifact	186417
+746	0	fmri_volume_trigger	R128	Response	186500
+746.02	0	left_hand_motor_imagery	S 4	Stimulus	186505
+746.392	0	bcg_r_peak	R	Pulse Artifact	186598
+746.516	0	left_hand_motor_imagery	S 4	Stimulus	186629
+747.02	0	left_hand_motor_imagery	S 4	Stimulus	186755
+747.124	0	bcg_r_peak	R	Pulse Artifact	186781
+747.52	0	left_hand_motor_imagery	S 4	Stimulus	186880
+747.872	0	bcg_r_peak	R	Pulse Artifact	186968
+748	0	fmri_volume_trigger	R128	Response	187000
+748.02	0	left_hand_motor_imagery	S 4	Stimulus	187005
+748.516	0	left_hand_motor_imagery	S 4	Stimulus	187129
+748.668	0	bcg_r_peak	R	Pulse Artifact	187167
+749.488	0	bcg_r_peak	R	Pulse Artifact	187372
+750	0	fmri_volume_trigger	R128	Response	187500
+750.296	0	bcg_r_peak	R	Pulse Artifact	187574
+751.084	0	bcg_r_peak	R	Pulse Artifact	187771
+751.86	0	bcg_r_peak	R	Pulse Artifact	187965
+752	0	fmri_volume_trigger	R128	Response	188000
+752.652	0	bcg_r_peak	R	Pulse Artifact	188163
+753.444	0	bcg_r_peak	R	Pulse Artifact	188361
+754	0	fmri_volume_trigger	R128	Response	188500
+754.24	0	bcg_r_peak	R	Pulse Artifact	188560
+755.012	0	bcg_r_peak	R	Pulse Artifact	188753
+755.784	0	bcg_r_peak	R	Pulse Artifact	188946
+756	0	fmri_volume_trigger	R128	Response	189000
+756.576	0	bcg_r_peak	R	Pulse Artifact	189144
+757.384	0	bcg_r_peak	R	Pulse Artifact	189346
+758	0	fmri_volume_trigger	R128	Response	189500
+758.2	0	bcg_r_peak	R	Pulse Artifact	189550
+759.008	0	bcg_r_peak	R	Pulse Artifact	189752
+759.792	0	bcg_r_peak	R	Pulse Artifact	189948
+760	0	fmri_volume_trigger	R128	Response	190000
+760.608	0	bcg_r_peak	R	Pulse Artifact	190152
+761.436	0	bcg_r_peak	R	Pulse Artifact	190359
+762	0	fmri_volume_trigger	R128	Response	190500
+762.256	0	bcg_r_peak	R	Pulse Artifact	190564
+763.072	0	bcg_r_peak	R	Pulse Artifact	190768
+763.868	0	bcg_r_peak	R	Pulse Artifact	190967
+764	0	fmri_volume_trigger	R128	Response	191000
+764.672	0	bcg_r_peak	R	Pulse Artifact	191168
+765.1	0	instruction_motor_execution	S 32	Stimulus	191275
+765.492	0	bcg_r_peak	R	Pulse Artifact	191373
+766	0	fmri_volume_trigger	R128	Response	191500
+766.32	0	bcg_r_peak	R	Pulse Artifact	191580
+767.116	0	bcg_r_peak	R	Pulse Artifact	191779
+767.896	0	bcg_r_peak	R	Pulse Artifact	191974
+768	0	fmri_volume_trigger	R128	Response	192000
+768.684	0	bcg_r_peak	R	Pulse Artifact	192171
+769.016	0	right_foot_motor_execution	S 5	Stimulus	192254
+769.508	0	bcg_r_peak	R	Pulse Artifact	192377
+769.516	0	right_foot_motor_execution	S 5	Stimulus	192379
+770	0	fmri_volume_trigger	R128	Response	192500
+770.016	0	right_foot_motor_execution	S 5	Stimulus	192504
+770.332	0	bcg_r_peak	R	Pulse Artifact	192583
+770.516	0	right_foot_motor_execution	S 5	Stimulus	192629
+771.02	0	right_foot_motor_execution	S 5	Stimulus	192755
+771.124	0	bcg_r_peak	R	Pulse Artifact	192781
+771.516	0	right_foot_motor_execution	S 5	Stimulus	192879
+771.932	0	bcg_r_peak	R	Pulse Artifact	192983
+772	0	fmri_volume_trigger	R128	Response	193000
+772.728	0	bcg_r_peak	R	Pulse Artifact	193182
+773.508	0	bcg_r_peak	R	Pulse Artifact	193377
+774	0	fmri_volume_trigger	R128	Response	193500
+774.016	0	right_foot_motor_execution	S 5	Stimulus	193504
+774.268	0	bcg_r_peak	R	Pulse Artifact	193567
+774.516	0	right_foot_motor_execution	S 5	Stimulus	193629
+775.016	0	right_foot_motor_execution	S 5	Stimulus	193754
+775.02	0	bcg_r_peak	R	Pulse Artifact	193755
+775.516	0	right_foot_motor_execution	S 5	Stimulus	193879
+775.772	0	bcg_r_peak	R	Pulse Artifact	193943
+776	0	fmri_volume_trigger	R128	Response	194000
+776.016	0	right_foot_motor_execution	S 5	Stimulus	194004
+776.516	0	right_foot_motor_execution	S 5	Stimulus	194129
+776.524	0	bcg_r_peak	R	Pulse Artifact	194131
+777.284	0	bcg_r_peak	R	Pulse Artifact	194321
+778	0	fmri_volume_trigger	R128	Response	194500
+778.04	0	bcg_r_peak	R	Pulse Artifact	194510
+778.836	0	bcg_r_peak	R	Pulse Artifact	194709
+779.016	0	right_foot_motor_execution	S 5	Stimulus	194754
+779.516	0	right_foot_motor_execution	S 5	Stimulus	194879
+779.664	0	bcg_r_peak	R	Pulse Artifact	194916
+780	0	fmri_volume_trigger	R128	Response	195000
+780.016	0	right_foot_motor_execution	S 5	Stimulus	195004
+780.488	0	bcg_r_peak	R	Pulse Artifact	195122
+780.516	0	right_foot_motor_execution	S 5	Stimulus	195129
+781.02	0	right_foot_motor_execution	S 5	Stimulus	195255
+781.284	0	bcg_r_peak	R	Pulse Artifact	195321
+781.52	0	right_foot_motor_execution	S 5	Stimulus	195380
+782	0	fmri_volume_trigger	R128	Response	195500
+782.06	0	bcg_r_peak	R	Pulse Artifact	195515
+782.832	0	bcg_r_peak	R	Pulse Artifact	195708
+783.612	0	bcg_r_peak	R	Pulse Artifact	195903
+784	0	fmri_volume_trigger	R128	Response	196000
+784.016	0	right_foot_motor_execution	S 5	Stimulus	196004
+784.404	0	bcg_r_peak	R	Pulse Artifact	196101
+784.516	0	right_foot_motor_execution	S 5	Stimulus	196129
+785.016	0	right_foot_motor_execution	S 5	Stimulus	196254
+785.204	0	bcg_r_peak	R	Pulse Artifact	196301
+785.516	0	right_foot_motor_execution	S 5	Stimulus	196379
+786	0	fmri_volume_trigger	R128	Response	196500
+786.016	0	right_foot_motor_execution	S 5	Stimulus	196504
+786.02	0	bcg_r_peak	R	Pulse Artifact	196505
+786.516	0	right_foot_motor_execution	S 5	Stimulus	196629
+786.852	0	bcg_r_peak	R	Pulse Artifact	196713
+787.648	0	bcg_r_peak	R	Pulse Artifact	196912
+788	0	fmri_volume_trigger	R128	Response	197000
+788.448	0	bcg_r_peak	R	Pulse Artifact	197112
+789.268	0	bcg_r_peak	R	Pulse Artifact	197317
+790	0	fmri_volume_trigger	R128	Response	197500
+790.108	0	bcg_r_peak	R	Pulse Artifact	197527
+790.936	0	bcg_r_peak	R	Pulse Artifact	197734
+791.752	0	bcg_r_peak	R	Pulse Artifact	197938
+792	0	fmri_volume_trigger	R128	Response	198000
+792.568	0	bcg_r_peak	R	Pulse Artifact	198142
+793.392	0	bcg_r_peak	R	Pulse Artifact	198348
+794	0	fmri_volume_trigger	R128	Response	198500
+794.244	0	bcg_r_peak	R	Pulse Artifact	198561
+795.076	0	bcg_r_peak	R	Pulse Artifact	198769
+795.912	0	bcg_r_peak	R	Pulse Artifact	198978
+796	0	fmri_volume_trigger	R128	Response	199000
+796.776	0	bcg_r_peak	R	Pulse Artifact	199194
+797.664	0	bcg_r_peak	R	Pulse Artifact	199416
+798	0	fmri_volume_trigger	R128	Response	199500
+798.596	0	bcg_r_peak	R	Pulse Artifact	199649
+799.484	0	bcg_r_peak	R	Pulse Artifact	199871
+800	0	fmri_volume_trigger	R128	Response	200000
+800.356	0	bcg_r_peak	R	Pulse Artifact	200089
+801.228	0	bcg_r_peak	R	Pulse Artifact	200307
+802	0	fmri_volume_trigger	R128	Response	200500
+802.112	0	bcg_r_peak	R	Pulse Artifact	200528
+802.948	0	bcg_r_peak	R	Pulse Artifact	200737
+803.1	0	instruction_motor_imagery	S 48	Stimulus	200775
+803.748	0	bcg_r_peak	R	Pulse Artifact	200937
+804	0	fmri_volume_trigger	R128	Response	201000
+804.484	0	bcg_r_peak	R	Pulse Artifact	201121
+805.232	0	bcg_r_peak	R	Pulse Artifact	201308
+806	0	fmri_volume_trigger	R128	Response	201500
+806.052	0	bcg_r_peak	R	Pulse Artifact	201513
+806.928	0	bcg_r_peak	R	Pulse Artifact	201732
+807.016	0	right_foot_motor_imagery	S 6	Stimulus	201754
+807.516	0	right_foot_motor_imagery	S 6	Stimulus	201879
+807.816	0	bcg_r_peak	R	Pulse Artifact	201954
+808	0	fmri_volume_trigger	R128	Response	202000
+808.016	0	right_foot_motor_imagery	S 6	Stimulus	202004
+808.516	0	right_foot_motor_imagery	S 6	Stimulus	202129
+808.68	0	bcg_r_peak	R	Pulse Artifact	202170
+809.016	0	right_foot_motor_imagery	S 6	Stimulus	202254
+809.516	0	right_foot_motor_imagery	S 6	Stimulus	202379
+809.528	0	bcg_r_peak	R	Pulse Artifact	202382
+810	0	fmri_volume_trigger	R128	Response	202500
+810.392	0	bcg_r_peak	R	Pulse Artifact	202598
+811.24	0	bcg_r_peak	R	Pulse Artifact	202810
+812	0	fmri_volume_trigger	R128	Response	203000
+812.016	0	right_foot_motor_imagery	S 6	Stimulus	203004
+812.084	0	bcg_r_peak	R	Pulse Artifact	203021
+812.516	0	right_foot_motor_imagery	S 6	Stimulus	203129
+812.908	0	bcg_r_peak	R	Pulse Artifact	203227
+813.016	0	right_foot_motor_imagery	S 6	Stimulus	203254
+813.516	0	right_foot_motor_imagery	S 6	Stimulus	203379
+813.74	0	bcg_r_peak	R	Pulse Artifact	203435
+814	0	fmri_volume_trigger	R128	Response	203500
+814.016	0	right_foot_motor_imagery	S 6	Stimulus	203504
+814.516	0	right_foot_motor_imagery	S 6	Stimulus	203629
+814.6	0	bcg_r_peak	R	Pulse Artifact	203650
+815.472	0	bcg_r_peak	R	Pulse Artifact	203868
+816	0	fmri_volume_trigger	R128	Response	204000
+816.352	0	bcg_r_peak	R	Pulse Artifact	204088
+817.016	0	right_foot_motor_imagery	S 6	Stimulus	204254
+817.22	0	bcg_r_peak	R	Pulse Artifact	204305
+817.516	0	right_foot_motor_imagery	S 6	Stimulus	204379
+818	0	fmri_volume_trigger	R128	Response	204500
+818.016	0	right_foot_motor_imagery	S 6	Stimulus	204504
+818.072	0	bcg_r_peak	R	Pulse Artifact	204518
+818.516	0	right_foot_motor_imagery	S 6	Stimulus	204629
+818.912	0	bcg_r_peak	R	Pulse Artifact	204728
+819.016	0	right_foot_motor_imagery	S 6	Stimulus	204754
+819.516	0	right_foot_motor_imagery	S 6	Stimulus	204879
+819.768	0	bcg_r_peak	R	Pulse Artifact	204942
+820	0	fmri_volume_trigger	R128	Response	205000
+820.64	0	bcg_r_peak	R	Pulse Artifact	205160
+821.476	0	bcg_r_peak	R	Pulse Artifact	205369
+822	0	fmri_volume_trigger	R128	Response	205500
+822.016	0	right_foot_motor_imagery	S 6	Stimulus	205504
+822.308	0	bcg_r_peak	R	Pulse Artifact	205577
+822.516	0	right_foot_motor_imagery	S 6	Stimulus	205629
+823.016	0	right_foot_motor_imagery	S 6	Stimulus	205754
+823.152	0	bcg_r_peak	R	Pulse Artifact	205788
+823.516	0	right_foot_motor_imagery	S 6	Stimulus	205879
+824	0	fmri_volume_trigger	R128	Response	206000
+824.016	0	right_foot_motor_imagery	S 6	Stimulus	206004
+824.036	0	bcg_r_peak	R	Pulse Artifact	206009
+824.516	0	right_foot_motor_imagery	S 6	Stimulus	206129
+824.9	0	bcg_r_peak	R	Pulse Artifact	206225
+825.744	0	bcg_r_peak	R	Pulse Artifact	206436
+826	0	fmri_volume_trigger	R128	Response	206500
+826.576	0	bcg_r_peak	R	Pulse Artifact	206644
+827.424	0	bcg_r_peak	R	Pulse Artifact	206856
+828	0	fmri_volume_trigger	R128	Response	207000
+828.288	0	bcg_r_peak	R	Pulse Artifact	207072
+829.172	0	bcg_r_peak	R	Pulse Artifact	207293
+830	0	fmri_volume_trigger	R128	Response	207500
+830.028	0	bcg_r_peak	R	Pulse Artifact	207507
+830.896	0	bcg_r_peak	R	Pulse Artifact	207724
+831.772	0	bcg_r_peak	R	Pulse Artifact	207943
+832	0	fmri_volume_trigger	R128	Response	208000
+832.656	0	bcg_r_peak	R	Pulse Artifact	208164
+833.532	0	bcg_r_peak	R	Pulse Artifact	208383
+834	0	fmri_volume_trigger	R128	Response	208500
+834.392	0	bcg_r_peak	R	Pulse Artifact	208598
+835.276	0	bcg_r_peak	R	Pulse Artifact	208819
+836	0	fmri_volume_trigger	R128	Response	209000
+836.196	0	bcg_r_peak	R	Pulse Artifact	209049
+837.104	0	bcg_r_peak	R	Pulse Artifact	209276
+837.98	0	bcg_r_peak	R	Pulse Artifact	209495
+838	0	fmri_volume_trigger	R128	Response	209500
+838.828	0	bcg_r_peak	R	Pulse Artifact	209707
+839.676	0	bcg_r_peak	R	Pulse Artifact	209919
+840	0	fmri_volume_trigger	R128	Response	210000
+840.552	0	bcg_r_peak	R	Pulse Artifact	210138
+841.104	0	instruction_motor_execution	S 32	Stimulus	210276
+841.452	0	bcg_r_peak	R	Pulse Artifact	210363
+842	0	fmri_volume_trigger	R128	Response	210500
+842.356	0	bcg_r_peak	R	Pulse Artifact	210589
+843.24	0	bcg_r_peak	R	Pulse Artifact	210810
+844	0	fmri_volume_trigger	R128	Response	211000
+844.152	0	bcg_r_peak	R	Pulse Artifact	211038
+845.016	0	right_hand_motor_execution	S 1	Stimulus	211254
+845.064	0	bcg_r_peak	R	Pulse Artifact	211266
+845.516	0	right_hand_motor_execution	S 1	Stimulus	211379
+845.936	0	bcg_r_peak	R	Pulse Artifact	211484
+846	0	fmri_volume_trigger	R128	Response	211500
+846.016	0	right_hand_motor_execution	S 1	Stimulus	211504
+846.516	0	right_hand_motor_execution	S 1	Stimulus	211629
+846.792	0	bcg_r_peak	R	Pulse Artifact	211698
+847.016	0	right_hand_motor_execution	S 1	Stimulus	211754
+847.516	0	right_hand_motor_execution	S 1	Stimulus	211879
+847.664	0	bcg_r_peak	R	Pulse Artifact	211916
+848	0	fmri_volume_trigger	R128	Response	212000
+848.5	0	bcg_r_peak	R	Pulse Artifact	212125
+849.316	0	bcg_r_peak	R	Pulse Artifact	212329
+850	0	fmri_volume_trigger	R128	Response	212500
+850.016	0	right_hand_motor_execution	S 1	Stimulus	212504
+850.136	0	bcg_r_peak	R	Pulse Artifact	212534
+850.516	0	right_hand_motor_execution	S 1	Stimulus	212629
+850.988	0	bcg_r_peak	R	Pulse Artifact	212747
+851.016	0	right_hand_motor_execution	S 1	Stimulus	212754
+851.516	0	right_hand_motor_execution	S 1	Stimulus	212879
+851.8	0	bcg_r_peak	R	Pulse Artifact	212950
+852	0	fmri_volume_trigger	R128	Response	213000
+852.016	0	right_hand_motor_execution	S 1	Stimulus	213004
+852.516	0	right_hand_motor_execution	S 1	Stimulus	213129
+852.62	0	bcg_r_peak	R	Pulse Artifact	213155
+853.444	0	bcg_r_peak	R	Pulse Artifact	213361
+854	0	fmri_volume_trigger	R128	Response	213500
+854.276	0	bcg_r_peak	R	Pulse Artifact	213569
+855.016	0	right_hand_motor_execution	S 1	Stimulus	213754
+855.096	0	bcg_r_peak	R	Pulse Artifact	213774
+855.516	0	right_hand_motor_execution	S 1	Stimulus	213879
+855.896	0	bcg_r_peak	R	Pulse Artifact	213974
+856	0	fmri_volume_trigger	R128	Response	214000
+856.016	0	right_hand_motor_execution	S 1	Stimulus	214004
+856.516	0	right_hand_motor_execution	S 1	Stimulus	214129
+856.736	0	bcg_r_peak	R	Pulse Artifact	214184
+857.016	0	right_hand_motor_execution	S 1	Stimulus	214254
+857.516	0	right_hand_motor_execution	S 1	Stimulus	214379
+857.56	0	bcg_r_peak	R	Pulse Artifact	214390
+858	0	fmri_volume_trigger	R128	Response	214500
+858.368	0	bcg_r_peak	R	Pulse Artifact	214592
+859.16	0	bcg_r_peak	R	Pulse Artifact	214790
+859.956	0	bcg_r_peak	R	Pulse Artifact	214989
+860	0	fmri_volume_trigger	R128	Response	215000
+860.016	0	right_hand_motor_execution	S 1	Stimulus	215004
+860.516	0	right_hand_motor_execution	S 1	Stimulus	215129
+860.756	0	bcg_r_peak	R	Pulse Artifact	215189
+861.016	0	right_hand_motor_execution	S 1	Stimulus	215254
+861.516	0	right_hand_motor_execution	S 1	Stimulus	215379
+861.528	0	bcg_r_peak	R	Pulse Artifact	215382
+862	0	fmri_volume_trigger	R128	Response	215500
+862.016	0	right_hand_motor_execution	S 1	Stimulus	215504
+862.276	0	bcg_r_peak	R	Pulse Artifact	215569
+862.516	0	right_hand_motor_execution	S 1	Stimulus	215629
+863.016	0	bcg_r_peak	R	Pulse Artifact	215754
+863.748	0	bcg_r_peak	R	Pulse Artifact	215937
+864	0	fmri_volume_trigger	R128	Response	216000
+864.476	0	bcg_r_peak	R	Pulse Artifact	216119
+865.168	0	bcg_r_peak	R	Pulse Artifact	216292
+865.86	0	bcg_r_peak	R	Pulse Artifact	216465
+866	0	fmri_volume_trigger	R128	Response	216500
+866.54	0	bcg_r_peak	R	Pulse Artifact	216635
+867.244	0	bcg_r_peak	R	Pulse Artifact	216811
+868	0	fmri_volume_trigger	R128	Response	217000
+868.012	0	bcg_r_peak	R	Pulse Artifact	217003
+868.844	0	bcg_r_peak	R	Pulse Artifact	217211
+869.68	0	bcg_r_peak	R	Pulse Artifact	217420
+870	0	fmri_volume_trigger	R128	Response	217500
+870.484	0	bcg_r_peak	R	Pulse Artifact	217621
+871.272	0	bcg_r_peak	R	Pulse Artifact	217818
+872	0	fmri_volume_trigger	R128	Response	218000
+872.072	0	bcg_r_peak	R	Pulse Artifact	218018
+872.904	0	bcg_r_peak	R	Pulse Artifact	218226
+873.736	0	bcg_r_peak	R	Pulse Artifact	218434
+874	0	fmri_volume_trigger	R128	Response	218500
+874.564	0	bcg_r_peak	R	Pulse Artifact	218641
+875.36	0	bcg_r_peak	R	Pulse Artifact	218840
+876	0	fmri_volume_trigger	R128	Response	219000
+876.172	0	bcg_r_peak	R	Pulse Artifact	219043
+877.016	0	bcg_r_peak	R	Pulse Artifact	219254
+877.88	0	bcg_r_peak	R	Pulse Artifact	219470
+878	0	fmri_volume_trigger	R128	Response	219500
+878.756	0	bcg_r_peak	R	Pulse Artifact	219689
+879.104	0	instruction_motor_imagery	S 48	Stimulus	219776
+879.616	0	bcg_r_peak	R	Pulse Artifact	219904
+880	0	fmri_volume_trigger	R128	Response	220000
+880.524	0	bcg_r_peak	R	Pulse Artifact	220131
+881.412	0	bcg_r_peak	R	Pulse Artifact	220353
+882	0	fmri_volume_trigger	R128	Response	220500
+882.284	0	bcg_r_peak	R	Pulse Artifact	220571
+883.016	0	right_hand_motor_imagery	S 2	Stimulus	220754
+883.112	0	bcg_r_peak	R	Pulse Artifact	220778
+883.516	0	right_hand_motor_imagery	S 2	Stimulus	220879
+883.948	0	bcg_r_peak	R	Pulse Artifact	220987
+884	0	fmri_volume_trigger	R128	Response	221000
+884.016	0	right_hand_motor_imagery	S 2	Stimulus	221004
+884.516	0	right_hand_motor_imagery	S 2	Stimulus	221129
+884.788	0	bcg_r_peak	R	Pulse Artifact	221197
+885.016	0	right_hand_motor_imagery	S 2	Stimulus	221254
+885.516	0	right_hand_motor_imagery	S 2	Stimulus	221379
+885.648	0	bcg_r_peak	R	Pulse Artifact	221412
+886	0	fmri_volume_trigger	R128	Response	221500
+886.492	0	bcg_r_peak	R	Pulse Artifact	221623
+887.344	0	bcg_r_peak	R	Pulse Artifact	221836
+888	0	fmri_volume_trigger	R128	Response	222000
+888.016	0	right_hand_motor_imagery	S 2	Stimulus	222004
+888.176	0	bcg_r_peak	R	Pulse Artifact	222044
+888.516	0	right_hand_motor_imagery	S 2	Stimulus	222129
+889.016	0	right_hand_motor_imagery	S 2	Stimulus	222254
+889.052	0	bcg_r_peak	R	Pulse Artifact	222263
+889.516	0	right_hand_motor_imagery	S 2	Stimulus	222379
+889.952	0	bcg_r_peak	R	Pulse Artifact	222488
+890	0	fmri_volume_trigger	R128	Response	222500
+890.016	0	right_hand_motor_imagery	S 2	Stimulus	222504
+890.516	0	right_hand_motor_imagery	S 2	Stimulus	222629
+890.864	0	bcg_r_peak	R	Pulse Artifact	222716
+891.788	0	bcg_r_peak	R	Pulse Artifact	222947
+892	0	fmri_volume_trigger	R128	Response	223000
+892.66	0	bcg_r_peak	R	Pulse Artifact	223165
+893.016	0	right_hand_motor_imagery	S 2	Stimulus	223254
+893.496	0	bcg_r_peak	R	Pulse Artifact	223374
+893.516	0	right_hand_motor_imagery	S 2	Stimulus	223379
+894	0	fmri_volume_trigger	R128	Response	223500
+894.016	0	right_hand_motor_imagery	S 2	Stimulus	223504
+894.328	0	bcg_r_peak	R	Pulse Artifact	223582
+894.516	0	right_hand_motor_imagery	S 2	Stimulus	223629
+895.016	0	right_hand_motor_imagery	S 2	Stimulus	223754
+895.184	0	bcg_r_peak	R	Pulse Artifact	223796
+895.516	0	right_hand_motor_imagery	S 2	Stimulus	223879
+896	0	fmri_volume_trigger	R128	Response	224000
+896.068	0	bcg_r_peak	R	Pulse Artifact	224017
+896.932	0	bcg_r_peak	R	Pulse Artifact	224233
+897.768	0	bcg_r_peak	R	Pulse Artifact	224442
+898	0	fmri_volume_trigger	R128	Response	224500
+898.016	0	right_hand_motor_imagery	S 2	Stimulus	224504
+898.516	0	right_hand_motor_imagery	S 2	Stimulus	224629
+898.612	0	bcg_r_peak	R	Pulse Artifact	224653
+899.016	0	right_hand_motor_imagery	S 2	Stimulus	224754
+899.472	0	bcg_r_peak	R	Pulse Artifact	224868
+899.516	0	right_hand_motor_imagery	S 2	Stimulus	224879
+900	0	fmri_volume_trigger	R128	Response	225000
+900.016	0	right_hand_motor_imagery	S 2	Stimulus	225004
+900.36	0	bcg_r_peak	R	Pulse Artifact	225090
+900.516	0	right_hand_motor_imagery	S 2	Stimulus	225129
+901.26	0	bcg_r_peak	R	Pulse Artifact	225315
+902	0	fmri_volume_trigger	R128	Response	225500
+902.112	0	bcg_r_peak	R	Pulse Artifact	225528
+902.948	0	bcg_r_peak	R	Pulse Artifact	225737
+903.808	0	bcg_r_peak	R	Pulse Artifact	225952
+904	0	fmri_volume_trigger	R128	Response	226000
+904.692	0	bcg_r_peak	R	Pulse Artifact	226173
+905.576	0	bcg_r_peak	R	Pulse Artifact	226394
+906	0	fmri_volume_trigger	R128	Response	226500
+906.416	0	bcg_r_peak	R	Pulse Artifact	226604
+907.248	0	bcg_r_peak	R	Pulse Artifact	226812
+908	0	fmri_volume_trigger	R128	Response	227000
+908.08	0	bcg_r_peak	R	Pulse Artifact	227020
+908.908	0	bcg_r_peak	R	Pulse Artifact	227227
+909.744	0	bcg_r_peak	R	Pulse Artifact	227436
+910	0	fmri_volume_trigger	R128	Response	227500
+910.608	0	bcg_r_peak	R	Pulse Artifact	227652
+911.504	0	bcg_r_peak	R	Pulse Artifact	227876
+912	0	fmri_volume_trigger	R128	Response	228000
+912.408	0	bcg_r_peak	R	Pulse Artifact	228102
+913.252	0	bcg_r_peak	R	Pulse Artifact	228313
+914	0	fmri_volume_trigger	R128	Response	228500
+914.08	0	bcg_r_peak	R	Pulse Artifact	228520
+914.912	0	bcg_r_peak	R	Pulse Artifact	228728
+915.684	0	bcg_r_peak	R	Pulse Artifact	228921
+916	0	fmri_volume_trigger	R128	Response	229000
+916.408	0	bcg_r_peak	R	Pulse Artifact	229102
+917.144	0	bcg_r_peak	R	Pulse Artifact	229286
+917.94	0	bcg_r_peak	R	Pulse Artifact	229485
+918	0	fmri_volume_trigger	R128	Response	229500
+918.764	0	bcg_r_peak	R	Pulse Artifact	229691
+918.82	11.18	bad_interval	Userdefined	Bad Interval	229705
+919.56	0	bcg_r_peak	R	Pulse Artifact	229890
+920	0	fmri_volume_trigger	R128	Response	230000
+920.332	0	bcg_r_peak	R	Pulse Artifact	230083
+921.12	0	bcg_r_peak	R	Pulse Artifact	230280
+921.94	0	bcg_r_peak	R	Pulse Artifact	230485
+922	0	fmri_volume_trigger	R128	Response	230500
+922.8	0	bcg_r_peak	R	Pulse Artifact	230700
+923.664	0	bcg_r_peak	R	Pulse Artifact	230916
+924	0	fmri_volume_trigger	R128	Response	231000
+924.508	0	bcg_r_peak	R	Pulse Artifact	231127
+925.316	0	bcg_r_peak	R	Pulse Artifact	231329
+926	0	fmri_volume_trigger	R128	Response	231500
+926.112	0	bcg_r_peak	R	Pulse Artifact	231528
+926.92	0	bcg_r_peak	R	Pulse Artifact	231730
+927.756	0	bcg_r_peak	R	Pulse Artifact	231939
+928	0	fmri_volume_trigger	R128	Response	232000
+928.608	0	bcg_r_peak	R	Pulse Artifact	232152

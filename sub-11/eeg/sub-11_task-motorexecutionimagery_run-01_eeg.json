@@ -1,0 +1,27 @@
+{
+  "TaskName": "motorexecutionimagery",
+  "TaskDescription": "Simultaneous EEG-fMRI alternating 22-s motor task blocks (2-s text instruction + four 3-s trials interleaved with 2-s inter-trial intervals across right-hand, left-hand, and right-foot motor execution and motor imagery) and 16-s resting-state blocks",
+  "Manufacturer": "Brain Products",
+  "ManufacturersModelName": "BrainAmp MR plus / BrainCap MR",
+  "SamplingFrequency": 250.0,
+  "PowerLineFrequency": 60,
+  "EEGReference": "FCz (online MR-compatible cap reference; see Bondi et al. 2025)",
+  "SoftwareFilters": {
+    "MRArtifactCorrection": {
+      "Description": "BrainVision Analyzer 2.3 MR gradient artifact (GA) and ballistocardiogram (BCG) artifact correction"
+    },
+    "BandpassFilter": {
+      "LowCutoffHz": 0.1,
+      "HighCutoffHz": 70.0
+    },
+    "NotchFilter": {
+      "FrequencyHz": 60.0
+    }
+  },
+  "RecordingType": "continuous",
+  "RecordingDuration": 930.0,
+  "EEGChannelCount": 63,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 1,
+  "EMGChannelCount": 0
+}
