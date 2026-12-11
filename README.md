@@ -16,7 +16,7 @@ As documented in Bondi et al. (2025, https://doi.org/10.1016/j.neuroimage.2025.1
 - **License**: Creative Commons Attribution-NonCommercial 4.0 International (`CC-BY-NC-4.0`)
 
 ## What Was Converted vs. Omitted
-- **Converted**: All **51** BrainVision EEG recordings (`preprocessed_eeg.zip`, `sub-01`..`sub-17`, 3 runs per participant, `13.15 h`) with anonymized `.vhdr` comments and `.vmrk` `New Segment` timestamps (`19000101000000000000`), full BIDS `*_channels.tsv`, `*_eeg.json`, `*_events.tsv` (`109021` stimulus, scanner-trigger `R128`, BCG `R`-peak, and `Bad Interval` annotations) + `task-motorexecutionimagery_events.json`, `participants.tsv`, and 4-file regular-Git `derivatives/neuralreport/` QC summary.
+- **Converted**: All **51** BrainVision EEG recordings (`preprocessed_eeg.zip`, `sub-01`..`sub-17`, 3 runs per participant, `13.15 h`) with anonymized `.vhdr` comments and `.vmrk` acquisition segment timestamps (`19000101000000000000`), full BIDS `*_channels.tsv`, `*_eeg.json`, `*_events.tsv` (`109021` stimulus, scanner-trigger `R128`, BCG `R`-peak, and `Bad Interval` annotations) + `task-motorexecutionimagery_events.json`, `participants.tsv`, and 4-file regular-Git `derivatives/neuralreport/` QC summary.
 - **Omitted**: Preprocessed 4D NIfTI fMRI volumes and motion-parameter text files (`preprocessed_fmri.zip`, 24.12 GB), AAL3 sensorimotor ROI masks (`atlas.zip`, 7 KB), and outer `.zip` containers (out of NEMAR electrophysiology scope; available at `10.1184/R1/29264621.v1`).
 
 ## Ethics Approval
