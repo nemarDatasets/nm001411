@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG-fMRI Dataset for A Whole-Brain EEG-Informed fMRI Analysis Across Multiple Motor Conditions",
-  "description": "A BIDS derivative dataset of MR-artifact-corrected scalp EEG recorded simultaneously with 3T fMRI from 17 healthy participants. Participants performed right-hand, left-hand and right-foot motor execution and motor imagery blocks, alternating with resting-state blocks. The release contains 51 BrainVision recordings (3 runs per participant) at 250 Hz with event annotations. It supports whole-brain EEG-informed fMRI analyses of neurovascular coupling. The fMRI data are not included.",
-  "methods_description": "EEG was acquired at 5,000 Hz with a BrainAmp MR plus / BrainCap MR system (64 channels) inside a Siemens Magnetom Prisma 3T scanner. Participants performed 22-second motor task blocks (a 2-second instruction cue followed by four 3-second trials) and 16-second rest blocks. Preprocessing in BrainVision Analyzer 2.3 removed gradient and ballistocardiogram artifacts, applied 0.1-70 Hz bandpass and 60 Hz notch filters, and downsampled the data to 250 Hz.",
+  "description": "This dataset contains MR-artifact-corrected scalp EEG recorded simultaneously with 3T fMRI from 17 healthy participants performing motor execution and motor imagery of the right hand, left hand, and right foot, alternating with resting blocks. Recordings were preprocessed to remove gradient and ballistocardiogram artifacts, filtered, and downsampled to 250 Hz. The data support whole-brain EEG-informed fMRI analyses of neurovascular coupling across motor conditions. Only EEG is included in this BIDS derivative; the fMRI data are available in the original KiltHub deposit.",
+  "methods_description": "EEG was acquired at 5,000 Hz with a BrainAmp MR plus / BrainCap MR system (64 channels) inside a Siemens Magnetom Prisma 3T scanner. Participants performed 22-second motor execution and motor imagery blocks (2-second cue plus four 3-second trials) and 16-second rest blocks across three runs. BrainVision Analyzer 2.3 was used to remove gradient and ballistocardiogram artifacts, apply 0.1-70 Hz bandpass and 60 Hz notch filtering, and downsample to 250 Hz.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -91,5 +91,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "ac5fc7219761a2a82dd4600f12b4147c8296c2f6753978b341fd963de3c31ad7"
+  "source_hash": "319c07168d639bb829ad8f7796a05386136695deb24992819557f9bd0644dcd3"
 }
