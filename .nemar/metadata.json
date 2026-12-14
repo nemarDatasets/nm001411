@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG-fMRI Dataset for A Whole-Brain EEG-Informed fMRI Analysis Across Multiple Motor Conditions",
-  "description": "Only MR-artifact-corrected BrainVision scalp EEG is included; no fMRI data. This BIDS derivative dataset contains MR-artifact-corrected scalp EEG recordings acquired simultaneously with 3T fMRI from 17 healthy participants. Participants performed right-hand, left-hand, and right-foot motor execution and motor imagery blocks alternating with rest. The release includes 51 BrainVision recordings (3 runs per participant) with event annotations. Gradient and ballistocardiogram artifacts were removed, and the data were filtered and downsampled to 250 Hz.",
-  "methods_description": "EEG was recorded with a BrainAmp MR plus amplifier and BrainCap MR (64 channels) inside a 3T Siemens Magnetom Prisma scanner. Task blocks lasted 22 s (a 2 s cue followed by four 3 s trials) and alternated with 16 s rest blocks. Preprocessing in BrainVision Analyzer 2.3 removed gradient and ballistocardiogram artifacts, applied 0.1-70 Hz bandpass and 60 Hz notch filters, and resampled the data to 250 Hz.",
+  "description": "A BIDS derivative dataset of MR-artifact-corrected scalp EEG recorded simultaneously with 3T fMRI from 17 healthy participants. Participants performed right-hand, left-hand and right-foot motor execution and motor imagery blocks, alternating with resting-state blocks. The release contains 51 BrainVision recordings (3 runs per participant) at 250 Hz with event annotations. It supports whole-brain EEG-informed fMRI analyses of neurovascular coupling. The fMRI data are not included.",
+  "methods_description": "EEG was acquired at 5,000 Hz with a BrainAmp MR plus / BrainCap MR system (64 channels) inside a Siemens Magnetom Prisma 3T scanner. Participants performed 22-second motor task blocks (a 2-second instruction cue followed by four 3-second trials) and 16-second rest blocks. Preprocessing in BrainVision Analyzer 2.3 removed gradient and ballistocardiogram artifacts, applied 0.1-70 Hz bandpass and 60 Hz notch filters, and downsampled the data to 250 Hz.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -38,7 +38,7 @@
       "term": "motor execution"
     },
     {
-      "term": "ballistocardiogram artifact"
+      "term": "neurovascular coupling"
     },
     {
       "term": "Electroencephalography",
@@ -88,7 +88,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "b3956fd3fe7fde6d573d5a204c61c470eed8c43c3d2ba6f32b77db9f81156560"
+  "source_hash": "ac5fc7219761a2a82dd4600f12b4147c8296c2f6753978b341fd963de3c31ad7"
 }
