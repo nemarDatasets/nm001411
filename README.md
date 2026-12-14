@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001411-blue)](https://doi.org/10.82901/nemar.nm001411)
+
 # EEG-fMRI Dataset for A Whole-Brain EEG-Informed fMRI Analysis Across Multiple Motor Conditions
 
 Only MR-artifact-corrected BrainVision scalp EEG is included; no fMRI data.
