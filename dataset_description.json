@@ -1,5 +1,5 @@
 {
-  "Name": "Simultaneous EEG-fMRI Motor Execution and Imagery Study: MR-Artifact-Corrected BrainVision Scalp EEG Subset",
+  "Name": "EEG-fMRI Dataset for A Whole-Brain EEG-Informed fMRI Analysis Across Multiple Motor Conditions",
   "BIDSVersion": "1.9.0",
   "DatasetType": "derivative",
   "License": "CC-BY-NC-4.0",
@@ -30,5 +30,5 @@
   "EthicsApprovals": [
     "Thirty-seven healthy, able-bodied participants were recruited for this study, each providing written informed consent under a protocol approved by the Institutional Review Board of Carnegie Mellon University (protocol number: STUDY2017_00000548)."
   ],
-  "Version": "1.0.1"
+  "Version": "1.0.2"
 }

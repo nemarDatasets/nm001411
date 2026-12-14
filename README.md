@@ -1,7 +1,11 @@
-# Simultaneous EEG-fMRI Motor Execution and Imagery Study: MR-Artifact-Corrected BrainVision Scalp EEG Subset
+# EEG-fMRI Dataset for A Whole-Brain EEG-Informed fMRI Analysis Across Multiple Motor Conditions
+
+Only MR-artifact-corrected BrainVision scalp EEG is included; no fMRI data.
 
 ## Overview
 This BIDS `derivative` electroencephalography (`EEG`) dataset contains all **51** MR-artifact-corrected continuous BrainVision (`.eeg`/`.vhdr`/`.vmrk`) scalp EEG recordings (**13.15 hours** header-measured duration; sampling rate: 250 Hz; channel counts: 64; **109021** event markers across `run-01`..`run-03` of `task-motorexecutionimagery`) from all **17** simultaneous EEG-fMRI participants (`sub-01`..`sub-17`) deposited in Carnegie Mellon University KiltHub record `29264621` (`10.1184/R1/29264621.v1`).
+
+EEG was acquired at 5,000 Hz and the deposited preprocessed recordings are at 250 Hz.
 
 During simultaneous 3T Siemens Magnetom Prisma fMRI and BrainAmp MR plus / BrainCap MR EEG acquisition, participants performed alternating 22-second motor task blocks (2-second text instruction cue followed by four 3-second trials interleaved with 2-second inter-trial intervals across right-hand, left-hand, and right-foot motor execution and motor imagery) and 16-second resting-state blocks. Upstream preprocessing in BrainVision Analyzer 2.3 removed MR gradient artifacts (GA) and ballistocardiogram (BCG) artifacts, applied 0.1-70 Hz bandpass and 60 Hz notch filtering, and resampled the continuous waveforms to 250 Hz.
 

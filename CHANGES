@@ -1,3 +1,6 @@
+1.0.2 2026-12-14
+  - Address the December 14 title denial: restore the exact registered source title in dataset_description.json and catalog metadata; keep conversion scope prominent in README and catalog description.
+
 1.0.1 2026-12-11
   - Normalized BrainVision .vhdr and .vmrk version header lines to regular-Git BIDS text blobs, pinned non-annex .gitattributes, and added 4-file regular-Git NeuralReport QC summary.
 1.0.0 2026-12-11

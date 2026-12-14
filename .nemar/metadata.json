@@ -1,8 +1,8 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Simultaneous EEG-fMRI Motor Execution and Imagery Study: MR-Artifact-Corrected BrainVision Scalp EEG Subset",
-  "description": "This BIDS derivative dataset contains MR-artifact-corrected scalp EEG recordings acquired simultaneously with 3T fMRI from 17 healthy participants. Participants performed right-hand, left-hand, and right-foot motor execution and motor imagery blocks alternating with rest. The release includes 51 BrainVision recordings (3 runs per participant) with event annotations. Gradient and ballistocardiogram artifacts were removed, and the data were filtered and downsampled to 250 Hz.",
+  "title": "EEG-fMRI Dataset for A Whole-Brain EEG-Informed fMRI Analysis Across Multiple Motor Conditions",
+  "description": "Only MR-artifact-corrected BrainVision scalp EEG is included; no fMRI data. This BIDS derivative dataset contains MR-artifact-corrected scalp EEG recordings acquired simultaneously with 3T fMRI from 17 healthy participants. Participants performed right-hand, left-hand, and right-foot motor execution and motor imagery blocks alternating with rest. The release includes 51 BrainVision recordings (3 runs per participant) with event annotations. Gradient and ballistocardiogram artifacts were removed, and the data were filtered and downsampled to 250 Hz.",
   "methods_description": "EEG was recorded with a BrainAmp MR plus amplifier and BrainCap MR (64 channels) inside a 3T Siemens Magnetom Prisma scanner. Task blocks lasted 22 s (a 2 s cue followed by four 3 s trials) and alternated with 16 s rest blocks. Preprocessing in BrainVision Analyzer 2.3 removed gradient and ballistocardiogram artifacts, applied 0.1-70 Hz bandpass and 60 Hz notch filters, and resampled the data to 250 Hz.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
